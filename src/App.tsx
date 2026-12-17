@@ -12,6 +12,7 @@ import Process from './pages/Process';
 import Blog from './pages/Blog';
 import BlogPost from './pages/BlogPost';
 import WorkPage from './pages/Work';
+import ProjectsPage from './pages/Projects';
 import Guides from './pages/Guides';
 import Guide from './pages/Guide';
 import AzService from './pages/AzService';
@@ -50,6 +51,7 @@ function App() {
             <Fragment key={p || 'tr'}>
               <Route path={p || '/'} element={<Layout><Home /></Layout>} />
               <Route path={`${p}/work`} element={<Layout><WorkPage /></Layout>} />
+              <Route path={`${p}/projects`} element={<Layout><ProjectsPage /></Layout>} />
               <Route path={`${p}/services`} element={<Layout><Services /></Layout>} />
               <Route path={`${p}/about`} element={<Layout><About /></Layout>} />
               <Route path={`${p}/process`} element={<Layout><Process /></Layout>} />
