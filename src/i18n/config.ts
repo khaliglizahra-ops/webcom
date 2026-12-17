@@ -374,11 +374,6 @@ const resources = {
                 d4: "After launch, we remain available for updates, fixes and questions.",
                 headline: "Our process"
             },
-            trust: {
-                q1: "They didn't just build a website; they built a revenue engine. Our lead volume tripled in 3 months.",
-                q2: "Strategic, fast, and highly technical. The new platform is lightyears ahead of our old setup.",
-                headline: 'What our clients say',
-            },
             cta: {
                 accent: "what we can do",
                 headline: "Find out what we can do for your business.",
@@ -853,11 +848,6 @@ const resources = {
                 s4: "Destek",
                 d4: "Yayından sonra ihtiyaç duyduğunuz değişiklikler için WhatsApp üzerinden bize ulaşabilirsiniz.",
                 headline: "Çalışma sürecimiz"
-            },
-            trust: {
-                q1: "Sadece bir web sitesi yapmadılar; bir gelir motoru kurdular. Lead hacmimiz 3 ayda üç katına çıktı.",
-                q2: "Stratejik, hızlı ve son derece teknik. Yeni platform eski sistemimizden ışık yılı ötede.",
-                headline: 'Müşterilerimiz ne diyor',
             },
             cta: {
                 accent: "neler yapabileceğimizi",
@@ -1339,11 +1329,6 @@ const resources = {
                 s4: "Dəstək",
                 d4: "Açılışdan sonra düzəliş və ya suallarınız üçün WhatsApp və ya telefon vasitəsilə bizə müraciət edə bilərsiniz.",
                 headline: "Layihənin mərhələləri"
-            },
-            trust: {
-                q1: "Onlar sadəcə veb sayt yox, real gəlir mühərriki qurdular. Müştəri sayımız 3 ay içində üç dəfə artdı.",
-                q2: "Strateji, sürətli və yüksək dərəcədə peşəkar. Yeni platformamız köhnə sistemimizdən işıq illəri qədər öndədir.",
-                headline: 'Müştərilərimizin rəyləri',
             },
             cta: {
                 accent: "müzakirə edək",
