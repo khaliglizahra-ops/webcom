@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Dersio 600bal sınağı — pulsuz onlayn sınaq</title>
-<meta name="description" content="Pulsuz onlayn DİM sınağı: balını və zəif mövzularını gör, sonra uyğun müəllimlə pulsuz dərs al.">
+<title>Dersio 600bal sınağı: pulsuz onlayn sınaq</title>
+<meta name="description" content="Pulsuz onlayn DİM sınağı. Balınızı və zəif mövzularınızı öyrənin, ardınca uyğun müəllimlə pulsuz dərs alın.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=mwz6han4">
+<link rel="stylesheet" href="styles.css?v=tq77pa">
 </head>
 <body class="exam-page">
 
 <header>
   <div class="wrap header-row">
-    <a href="index.html" class="logo" aria-label="Dersio ana səhifə">
+    <a href="index.html" class="logo" aria-label="Dersio ana səhifəsi">
       <img class="logo-img" src="img/logo.svg" alt="Dersio" width="101" height="30">
     </a>
     <div style="flex:1"></div>
@@ -30,11 +30,11 @@
       <div class="stack" style="gap:16px">
         <p class="eyebrow">Pulsuz · onlayn · <span id="ex-duration">45</span> dəqiqə</p>
         <h1 style="font-size:clamp(34px,5vw,48px)">600bal sınağı</h1>
-        <p class="muted" style="font-size:18px">Balını və zəif mövzularını gör. Sonra həmin fənn üzrə uyğun müəllimlə pulsuz dərs al.</p>
+        <p class="muted" style="font-size:18px">Balınızı və zəif mövzularınızı öyrənin. Ardınca həmin fənn üzrə uyğun müəllimlə pulsuz dərs alın.</p>
         <ul class="vsteps">
           <li><b>1</b><span><span id="ex-count">24</span> sual: <span id="ex-subjects"></span></span></li>
-          <li><b>2</b><span>Vaxt bitəndə sınaq avtomatik tamamlanır</span></li>
-          <li><b>3</b><span>Səhifə bağlansa, cavabların yadda qalır</span></li>
+          <li><b>2</b><span>Vaxt bitdikdə sınaq avtomatik olaraq tamamlanır</span></li>
+          <li><b>3</b><span>Səhifə bağlansa belə, cavablarınız yadda saxlanılır</span></li>
         </ul>
         <p class="form-note" id="ex-edition"></p>
       </div>
@@ -48,7 +48,7 @@
         </div>
         <label class="check"><input type="checkbox" id="s-consent" required> Nəticələrin və təkliflərin telefona göndərilməsinə razıyam.</label>
         <p class="error" hidden></p>
-        <button class="btn btn-primary" type="submit">Sınağa başla</button>
+        <button class="btn btn-primary" type="submit">Sınağa başlayın</button>
       </form>
     </div>
   </section>
@@ -57,7 +57,7 @@
   <section id="view-closed" class="exam-view" hidden>
     <div class="card" style="padding:32px;max-width:640px;margin:0 auto;display:flex;flex-direction:column;gap:14px">
       <h2>Sınaq hələ açılmayıb</h2>
-      <p class="muted">Növbəti sınaq: <strong id="closed-date">tarix tezliklə</strong>. Qeydiyyatdan keç, sınaq günü sənə xatırladaq.</p>
+      <p class="muted">Növbəti sınaq: <strong id="closed-date">tarix tezliklə elan olunacaq</strong>. Qeydiyyatdan keçin, sınaq günü sizə xatırladaq.</p>
       <a class="btn btn-primary" href="index.html#sinaq">Pulsuz qeydiyyat</a>
     </div>
   </section>
@@ -79,7 +79,7 @@
         <strong>Suallar</strong>
         <div id="palette"></div>
         <p class="form-note"><span class="dot done"></span> cavablanıb &nbsp; <span class="dot"></span> boş</p>
-        <button class="btn btn-lime" id="btn-finish" type="button">Sınağı bitir</button>
+        <button class="btn btn-lime" id="btn-finish" type="button">Sınağı bitirin</button>
       </aside>
     </div>
   </section>
@@ -110,25 +110,25 @@
         <div class="card" style="padding:24px;display:flex;flex-direction:column;gap:12px;background:var(--mint);border-color:var(--mint)">
           <h3 id="r-offer-title"></h3>
           <p class="muted" id="r-offer-text"></p>
-          <a class="btn btn-primary" id="r-offer-btn" href="index.html#qeydiyyat">Pulsuz dərsə yazıl</a>
-          <button class="btn btn-ghost" id="r-send" type="button">Nəticəni koordinatora göndər</button>
+          <a class="btn btn-primary" id="r-offer-btn" href="index.html#qeydiyyat">Pulsuz dərsə yazılın</a>
+          <button class="btn btn-ghost" id="r-send" type="button">Nəticəni koordinatora göndərin</button>
           <div class="form-result" id="r-send-result" role="status"></div>
         </div>
       </div>
 
       <details class="card" style="padding:8px 24px">
-        <summary>Cavablara bax</summary>
+        <summary>Cavablara baxın</summary>
         <ol class="review" id="r-review"></ol>
       </details>
 
-      <p class="form-note">Bal sadələşdirilmiş hesablamadır (düzgün cavabların payı × <span class="r-maxnum"></span>) və rəsmi DİM balı deyil. İştirakçılar arasında yerini koordinatorumuz sınaq günündən sonra göndərəcək.</p>
-      <div><button class="btn btn-ghost" id="r-restart" type="button">Yenidən başla</button></div>
+      <p class="form-note">Bal sadələşdirilmiş qaydada hesablanır (düzgün cavabların payı × <span class="r-maxnum"></span>) və rəsmi DİM balı deyil. İştirakçılar arasında yerinizi koordinatorumuz sınaq günündən sonra göndərəcək.</p>
+      <div><button class="btn btn-ghost" id="r-restart" type="button">Yenidən başlayın</button></div>
     </div>
   </section>
 </main>
 
-<script src="config.js?v=mwz6han4"></script>
-<script src="questions.js?v=mwz6han4"></script>
-<script src="exam.js?v=mwz6han4"></script>
+<script src="config.js?v=tq77pa"></script>
+<script src="questions.js?v=tq77pa"></script>
+<script src="exam.js?v=tq77pa"></script>
 </body>
 </html>

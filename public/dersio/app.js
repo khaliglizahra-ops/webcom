@@ -109,8 +109,8 @@ if (!(window.DERSIO_CONFIG || {}).static) fetch("/api/me").then(function (r) { r
     if (!d.questions.length) {
       var empty = el("div", "card home-qa-empty");
       empty.appendChild(el("strong", null, "Hələ sual yoxdur"));
-      empty.appendChild(el("p", "muted", "İlk sualı sən ver: yoxlanılmış müəllimlər addım-addım izah edəcək."));
-      var a = el("a", "btn btn-primary", "İlk sualı ver"); a.href = "sual-cavab.html#ver"; empty.appendChild(a);
+      empty.appendChild(el("p", "muted", "İlk sualı siz verin. Yoxlanılmış müəllimlər cavabı addım-addım izah edəcək."));
+      var a = el("a", "btn btn-primary", "İlk sualı verin"); a.href = "sual-cavab.html#ver"; empty.appendChild(a);
       box.appendChild(empty); return;
     }
     d.questions.forEach(function (q) {

@@ -74,7 +74,7 @@
       box.appendChild(b);
     });
     $("btn-prev").disabled = i === 0;
-    $("btn-next").textContent = i === Q.length - 1 ? "Bitir" : "Növbəti →";
+    $("btn-next").textContent = i === Q.length - 1 ? "Bitirin" : "Növbəti →";
   }
   function renderPalette() {
     var p = $("palette"); p.innerHTML = "";
@@ -99,7 +99,7 @@
   $("btn-finish").addEventListener("click", askFinish);
   function askFinish() {
     var empty = state.answers.filter(function (a) { return a === null; }).length;
-    var msg = empty ? empty + " sual cavabsız qalıb. Sınağı bitirmək istəyirsən?" : "Sınağı bitirmək istəyirsən?";
+    var msg = empty ? empty + " sual cavabsız qalıb. Sınağı bitirmək istəyirsiniz?" : "Sınağı bitirmək istəyirsiniz?";
     if (confirm(msg)) finish();
   }
   function finish() {
@@ -153,7 +153,7 @@
     var r = compute();
     show("result");
     var first = state.student.name.split(" ")[0];
-    $("r-title").textContent = "Afərin, " + first + "!";
+    $("r-title").textContent = "Təşəkkür edirik, " + first + "!";
     $("r-sub").textContent = r.correct + " / " + r.total + " düzgün cavab · " + r.minutes + " dəqiqə";
     $("r-score").textContent = r.score;
     $("r-max").textContent = EX.maxScore + " üzərindən";
@@ -171,7 +171,7 @@
     });
 
     var wl = $("r-weak"); wl.innerHTML = "";
-    if (!r.weak.length) wl.innerHTML = "<li>Zəif mövzu tapılmadı. Əla nəticədir!</li>";
+    if (!r.weak.length) wl.innerHTML = "<li>Zəif mövzu aşkar edilmədi. Bu, əla nəticədir.</li>";
     r.weak.slice(0, 6).forEach(function (t) {
       var li = document.createElement("li");
       li.innerHTML = "<span></span><small></small>";
@@ -182,7 +182,7 @@
 
     var ws = r.weakestSubject;
     $("r-offer-title").textContent = ws + " üzrə pulsuz dərs";
-    $("r-offer-text").textContent = "Bu fənn üzrə yoxlanılmış müəllimlə 15 dəqiqəlik pulsuz tanışlıq dərsi. Zəif mövzular üzərində birlikdə plan qurun.";
+    $("r-offer-text").textContent = "Bu fənn üzrə yoxlanılmış müəllimlə 15 dəqiqəlik pulsuz tanışlıq dərsi. Müəllimlə birlikdə zəif mövzular üzrə iş planı hazırlayın.";
     var topics = r.weak.filter(function (t) { return t.subject === ws; }).map(function (t) { return t.topic; }).join(", ");
     var note = "600bal sınağı: " + r.score + " bal" + (topics ? ". Zəif mövzular: " + topics : "");
     $("r-offer-btn").href = "index.html?fenn=" + encodeURIComponent(ws) + "&qeyd=" + encodeURIComponent(note) + "#qeydiyyat";
@@ -193,7 +193,7 @@
       var li = document.createElement("li"); li.className = ok ? "ok" : "bad";
       li.innerHTML = "<div></div><small></small>";
       li.querySelector("div").textContent = q.text;
-      li.querySelector("small").textContent = (ok ? "✓ " : "✗ ") + "Sənin cavabın: " + (a === null ? "boş" : q.options[a]) + (ok ? "" : " · Düzgün: " + q.options[q.answer]);
+      li.querySelector("small").textContent = (ok ? "✓ " : "✗ ") + "Sizin cavabınız: " + (a === null ? "boş" : q.options[a]) + (ok ? "" : " · Düzgün cavab: " + q.options[q.answer]);
       rv.appendChild(li);
     });
 
@@ -214,16 +214,16 @@
     var out = $("r-send-result");
     if (wa) {
       window.open("https://wa.me/" + wa + "?text=" + encodeURIComponent(msg), "_blank", "noopener");
-      out.innerHTML = "<strong>WhatsApp açıldı.</strong> Mesajı göndər, koordinatorumuz sənə uyğun müəllim təklif edəcək.";
+      out.innerHTML = "<strong>WhatsApp açıldı.</strong> Mesajı göndərin, koordinatorumuz sizə uyğun müəllim təklif edəcək.";
     } else {
-      out.innerHTML = "<strong>Hazırdır.</strong> (WhatsApp nömrəsi hələ qoşulmayıb.)<pre></pre>";
+      out.innerHTML = "<strong>Nəticə hazırdır.</strong> (WhatsApp nömrəsi hələ qoşulmayıb.)<pre></pre>";
       out.querySelector("pre").textContent = msg;
     }
     out.classList.add("show");
   }
 
   $("r-restart").addEventListener("click", function () {
-    if (!confirm("Nəticən silinəcək. Yenidən başlamaq istəyirsən?")) return;
+    if (!confirm("Nəticəniz silinəcək. Yenidən başlamaq istəyirsiniz?")) return;
     try { localStorage.removeItem(KEY); } catch (e) {}
     state = null; show("start");
   });
