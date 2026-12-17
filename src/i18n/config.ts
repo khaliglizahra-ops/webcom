@@ -18,38 +18,38 @@ const resources = {
             },
             meta: {
                 workTitle: "Our Work | WebCom, Ankara",
-                workDesc: "Websites and online stores we have built for shops and businesses, most of them in Ankara.",
+                workDesc: "Websites and online stores we have designed and built for businesses, most of them based in Ankara.",
                 homeTitle: "Websites, Online Stores & SEO for Businesses | WebCom",
-                homeDesc: "WebCom designs websites and online stores for businesses, gets them found on Google and runs their ads. We stay with you after launch.",
+                homeDesc: "WebCom designs websites and online stores, improves visibility on Google and manages advertising for businesses, with ongoing support after launch.",
                 aboutTitle: "About WebCom | Web Studio in Ankara",
-                aboutDesc: "A small web studio in Ankara. We learn how your business works first, then build a simple website or online store for it.",
+                aboutDesc: "A web studio in Ankara. We start by understanding how your business operates, then design a website or online store around it.",
                 servicesTitle: "Services | WebCom",
-                servicesDesc: "Websites, online stores, Google and Maps listings, ad management, logos and small automation tools. Each job priced on its scope.",
+                servicesDesc: "Websites, online stores, Google and Maps listings, ad management, brand identity and automation tools. Every project is priced on its scope.",
                 processTitle: "How We Work | WebCom",
-                processDesc: "How a WebCom website project runs, from the first call to launch and the support after it.",
+                processDesc: "How a WebCom project runs, from the initial consultation through launch and ongoing support.",
                 blogTitle: "The WebCom Blog | Satirical Tech Insights",
                 blogDesc: "Thought-leadership for founders who mistake confidence for competence.",
                 contactTitle: "Contact | WebCom",
-                contactDesc: "Tell us briefly about your project and we'll come back within one working day with a clear quote.",
+                contactDesc: "Tell us briefly about your project and we will respond within one working day with a clear written quote.",
                 strategyTitle: "Get a Free Quote | WebCom",
-                strategyDesc: "A free, no-obligation first call about your website, Google visibility or online store."
+                strategyDesc: "A free, no-obligation consultation about your website, Google visibility or online store."
             },
             processPage: {
                 titlePart1: "How we ",
                 titleHighlight: "work.",
-                subtitle: "Four steps. At each one you know what we're doing and what it costs.",
+                subtitle: "Four clearly defined stages. At each one, you know what we are working on and what it costs.",
                 step1Num: "Step 01",
-                step1Title: "Getting to know you",
-                step1Desc: "We visit your business or talk on the phone. Once we understand where you are now, who your customers are and what you expect from your site, we send you a written quote.",
+                step1Title: "Discovery",
+                step1Desc: "We meet at your premises or speak by phone. Once we understand your current position, your customers and what you expect from your website, we send you a written quote.",
                 step2Num: "Step 02",
                 step2Title: "Design and build",
-                step2Desc: "We design your site from scratch for your business, not from a bought template. We review the drafts together and make the changes you want.",
+                step2Desc: "We design your website from scratch for your business, without purchased templates. We review each draft with you and incorporate your feedback.",
                 step3Num: "Step 03",
-                step3Title: "Testing",
-                step3Desc: "We check every page on phones, tablets and computers, test the forms and payments, and make sure the site loads fast.",
+                step3Title: "Testing and quality control",
+                step3Desc: "We check every page on phones, tablets and desktops, test all forms and payments, and optimise loading speed.",
                 step4Num: "Step 04",
                 step4Title: "Launch and support",
-                step4Desc: "We put your site live and complete your Google listing. After that, we're here for updates, fixes and new pages."
+                step4Desc: "We launch your website and complete your Google Business Profile. After launch, we remain available for updates, fixes and new pages."
             },
             blogPage: {
                 titlePart1: 'Corporate ',
@@ -142,72 +142,72 @@ const resources = {
                 }
             },
             work: {
-                arcSub: "From a pet shop to a tattoo studio, a pizza place to an electrical contractor: sites we built for very different businesses. All of them are live, so open any one and take a look.",
+                arcSub: "From a pet shop to a tattoo studio, and from a pizza restaurant to an electrical contractor, these websites serve very different businesses. Every project is live, and each one can be opened and viewed.",
                 arcAccent: "real businesses",
-                arcTitle: "Sites we built for real businesses.",
+                arcTitle: "Websites built for real businesses.",
                 reelPlay: "Play showreel",
                 reelPause: "Pause showreel",
                 reelLabel: "Showreel",
                 count_other: "{{count}} projects",
                 count_one: "{{count}} project",
                 accent: "work",
-                headline: "Some of our work",
-                allLink: "All work",
+                headline: "Selected work",
+                allLink: "View all work",
                 pageTitle: "Our work",
-                pageSubtitle: "Every project started by getting to know the business and its customers. Click a project to open the live site.",
+                pageSubtitle: "Each project began with a clear understanding of the business and its customers. Select a project to open the live site.",
                 visit: "Visit site",
                 demo: "Demo",
                 items: {
                     petshop6: {
                         type: "Pet shop",
                         place: "Bahçelievler, Ankara",
-                        desc: "Online shop for cat and dog food. Customers fill a basket and confirm the order on WhatsApp; delivery inside Ankara is free.",
+                        desc: "Online store for cat and dog food. Customers build their basket and confirm the order via WhatsApp, with free delivery within Ankara.",
                         tags: "Online store · WhatsApp orders · Turkish and English"
                     },
                     blackinkart: {
                         type: "Tattoo and piercing studio",
                         place: "Çankaya, Ankara",
-                        desc: "Studio website with portfolio, artists, hygiene information, online booking and a 3D tattoo preview.",
+                        desc: "Studio website featuring the portfolio, artist profiles, hygiene information, online booking and a 3D tattoo preview.",
                         tags: "Website · Booking · 3D preview"
                     },
                     piercingland: {
                         type: "Piercing store",
                         place: "Bahçelievler, Ankara",
-                        desc: "Online store that ships across Türkiye, with categories, ready-made sets, material guides and a page to try piercings on.",
+                        desc: "Online store shipping across Türkiye, with product categories, ready-made sets, material guides and a virtual try-on page.",
                         tags: "Online store · Try-on · Turkish and English"
                     },
                     balkabagi: {
                         type: "Cold-pressed juice shop",
                         place: "Bahçelievler, Ankara",
-                        desc: "A bright, simple site with the menu, the shop’s story, directions and a call button.",
+                        desc: "A bright, clean website featuring the menu, the shop’s story, directions and a call button.",
                         tags: "Website · Menu · Directions"
                     },
                     bagizza: {
                         type: "Baguette pizza restaurant",
                         place: "Türkiye",
-                        desc: "Brand site with the menu, campaigns, branches and franchise pages, plus an order button.",
+                        desc: "Brand website featuring the menu, campaigns, branches and franchise information, with a direct order button.",
                         tags: "Website · Menu · Franchise"
                     },
                     zet: {
                         type: "Electrical contractor",
                         place: "Lüleburgaz",
-                        desc: "Company site for an industrial electrical contractor: services, references, projects and a quote request.",
+                        desc: "Corporate website for an industrial electrical contractor, covering services, references, projects and quote requests.",
                         tags: "Company website · Quote form"
                     },
                     nukleon: {
                         type: "Lab equipment manufacturer",
                         place: "İvedik OSB, Ankara",
-                        desc: "Product catalogue with 360° 3D product views, filters and comparison. Built as a demo; ordering is switched off.",
+                        desc: "Product catalogue with 360° 3D product views, filtering and comparison. Built as a demonstration; ordering is disabled.",
                         tags: "Catalogue · 3D product view"
                     }
                 }
             },
             marquee: {
-                label: "Businesses we've built for",
+                label: "Businesses we have worked with",
             },
             manifesto: {
-                badge: "Why us?",
-                text: "When someone looks you up, the first thing they usually see is your site on their phone. If the menu won't open or they can't find your number, they move on to the next one. We get those first few seconds right: a site that loads fast, says plainly what you do, and lets people call you with one tap.",
+                badge: "Why WebCom",
+                text: "When customers look up your business, the first thing they usually see is your website on a phone. If the menu does not open or the phone number is hard to find, they move on to a competitor. We focus on getting those first few seconds right: a website that loads quickly, states clearly what you offer and lets customers call you with a single tap.",
             },
             cards: {
                 menu: "Menu · Prices · Contact",
@@ -227,14 +227,14 @@ const resources = {
                 c1Text: "A website that loads fast and",
                 c1Accent: "works on every phone.",
                 c2Label: "Online store",
-                c2Text: "A store that keeps taking orders",
-                c2Accent: "while you sleep.",
+                c2Text: "An online store that accepts orders",
+                c2Accent: "around the clock.",
                 c3Label: "Google & Maps",
-                c3Text: "When people nearby search,",
-                c3Accent: "they find you.",
+                c3Text: "Be found by customers",
+                c3Accent: "searching nearby.",
                 c4Label: "Ads",
-                c4Text: "Ads with a report on",
-                c4Accent: "where every lira went.",
+                c4Text: "Ad campaigns with clear reporting on",
+                c4Accent: "every lira spent.",
                 projects_one: "{{count}} live project",
                 projects_other: "{{count}} live projects",
                 studio: "Web · E-commerce · Search",
@@ -243,45 +243,45 @@ const resources = {
             },
             hero: {
                 after: "for your business.",
-                words: "Websites|Online stores|Google visibility|Ads that sell",
+                words: "Websites|Online stores|Google visibility|Ad campaigns",
                 before: "",
-                photoCaption: "Built for the shops on your street.",
+                photoCaption: "Built for local businesses.",
                 accent: "online stores",
                 eyebrow: "Web studio in Ankara",
                 recentLabel: "Recent work:",
                 headline: "Websites and online stores for your business.",
-                subheadline: "We build sites and online stores from scratch and help you get found on Google. After launch, we're still a WhatsApp message away.",
+                subheadline: "We design websites and online stores from scratch and help your business get found on Google. After launch, our team remains available on WhatsApp.",
                 primaryCta: "Get a Free Quote",
                 secondaryCta: "See Our Work"
             },
             problem: {
-                headline1: "Most shops already have a website. ",
-                headlineHighlight: "It just doesn't do much.",
-                title1: "Hard to find",
-                desc1: "People search \"near me\" and your shop isn't on Google or Maps, or the details are out of date.",
-                title2: "Hard to use on a phone",
-                desc2: "Most visitors are on their phones. If the menu, prices or phone number are hard to find, they leave.",
-                title3: "No way to order or book",
-                desc3: "Customers want to order, book or message you from the site. If they can't, they call someone else.",
-                inlineCta: "Let's look at yours"
+                headline1: "Most businesses already have a website. ",
+                headlineHighlight: "Few of them bring in customers.",
+                title1: "Difficult to find",
+                desc1: "Customers search for \"near me\" and your business does not appear on Google or Maps, or the listing is out of date.",
+                title2: "Difficult to use on mobile",
+                desc2: "Most visitors arrive on a phone. If the menu, prices or phone number are hard to find, they leave.",
+                title3: "No online ordering or booking",
+                desc3: "Customers expect to order, book or send a message through your website. If they cannot, they contact a competitor.",
+                inlineCta: "Request a review of your site"
             },
             servicesMenu: {
                 accent: "from one team",
-                headline: "Site, store, Google and ads, from one team.",
+                headline: "Websites, online stores, Google and advertising from one team.",
                 allLink: "All services",
                 s1: "Websites",
-                d1: "A site that works properly on any phone and shows straight away what you sell, where you are and how to reach you.",
+                d1: "A website that performs well on every phone and shows immediately what you offer, where you are and how to reach you.",
                 s2: "Google & Maps",
-                d2: "We set up your Google Business profile and your site together, so customers searching nearby actually find you.",
+                d2: "We set up your Google Business Profile alongside your website so that customers searching nearby can find you.",
                 s3: "Ad Management",
-                d3: "We run your Google, Instagram and Facebook ads within your budget and show you what they bring in, in plain reports.",
+                d3: "We manage your Google, Instagram and Facebook ads within your budget and provide clear monthly reports on the results.",
                 s4: "Logo & Brand Identity",
-                d4: "A logo, colours and fonts that look the same on your shop sign, menu, social media and business cards.",
+                d4: "A logo, colour palette and typography applied consistently across your signage, menu, social media and business cards.",
                 s5: "Online Stores",
-                d5: "We set up card payments, stock tracking and delivery options. You deal with the orders.",
+                d5: "We set up card payments, stock tracking and delivery options so that you can focus on fulfilling orders.",
                 s6: "Automation",
-                d6: "Online booking, WhatsApp order forms, automatic invoices… Small tools that take the repetitive work off your week.",
-                learnMore: "See details"
+                d6: "Online booking, WhatsApp order forms and automated invoicing: practical tools that reduce repetitive day-to-day work.",
+                learnMore: "View details"
             },
             glitch: {
                 title: 'We Build Good Websites for You',
@@ -299,18 +299,18 @@ const resources = {
             },
             difference: {
                 title: "That was the joke.",
-                desc: "Plenty of sites still look like that first screen. Ours don't. Have a look around.",
-                btn: "Show me the site",
+                desc: "Many websites still look like that first screen. Ours do not. We invite you to explore the site.",
+                btn: "Continue to the site",
                 ps: "(P.S. No, we didn't hack your computer.)"
             },
             servicesPage: {
                 title: "Our services",
-                subtitle: "We price each job on what it involves. Tell us what you need and we'll send you a quote.",
+                subtitle: "Each project is priced according to its scope. Tell us what you need and we will send you a written quote.",
                 btn: "Get a Quote",
                 s1: {
                     title: "Websites",
-                    desc: "A site that works properly on any phone and shows straight away what you sell, where you are and how to reach you.",
-                    f1: "Mobile-friendly design",
+                    desc: "A website that performs well on every phone and shows immediately what you offer, where you are and how to reach you.",
+                    f1: "Mobile-first design",
                     f2: "Turkish and English versions",
                     f3: "Call, map and WhatsApp buttons",
                     btn: "Details",
@@ -318,34 +318,34 @@ const resources = {
                 },
                 s2: {
                     title: "Google & Maps",
-                    desc: "We set up your Google Business profile and your site together, so customers searching nearby actually find you.",
-                    f1: "Google Business profile",
-                    f2: "Local keywords",
-                    f3: "Site speed and technical fixes",
+                    desc: "We set up your Google Business Profile alongside your website so that customers searching nearby can find you.",
+                    f1: "Google Business Profile setup",
+                    f2: "Local keyword optimisation",
+                    f3: "Site speed and technical SEO",
                     btn: "Details",
                     img: "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&q=80&w=800"
                 },
                 s3: {
                     title: "Ad Management",
-                    desc: "We run your Google, Instagram and Facebook ads within your budget and show you what they bring in, in plain reports.",
+                    desc: "We manage your Google, Instagram and Facebook ads within your budget and provide clear monthly reports on the results.",
                     f1: "Google Ads",
                     f2: "Instagram and Facebook ads",
-                    f3: "Monthly results report",
+                    f3: "Monthly performance report",
                     btn: "Details",
                     img: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800"
                 },
                 s4: {
                     title: "Logo & Brand Identity",
-                    desc: "A logo, colours and fonts that look the same on your shop sign, menu, social media and business cards.",
+                    desc: "A logo, colour palette and typography applied consistently across your signage, menu, social media and business cards.",
                     f1: "Logo design",
-                    f2: "Colours and fonts",
-                    f3: "Sign, menu and social media templates",
+                    f2: "Colour palette and typography",
+                    f3: "Signage, menu and social media templates",
                     btn: "Details",
                     img: "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&q=80&w=800"
                 },
                 s5: {
                     title: "Online Stores",
-                    desc: "We set up card payments, stock tracking and delivery options. You deal with the orders.",
+                    desc: "We set up card payments, stock tracking and delivery options so that you can focus on fulfilling orders.",
                     f1: "Product catalogue",
                     f2: "Card payments",
                     f3: "Stock and order tracking",
@@ -354,42 +354,42 @@ const resources = {
                 },
                 s6: {
                     title: "Automation",
-                    desc: "Online booking, WhatsApp order forms, automatic invoices… Small tools that take the repetitive work off your week.",
+                    desc: "Online booking, WhatsApp order forms and automated invoicing: practical tools that reduce repetitive day-to-day work.",
                     f1: "Online booking",
-                    f2: "WhatsApp and form orders",
-                    f3: "Simple admin panel",
+                    f2: "WhatsApp and web form orders",
+                    f3: "Easy-to-use admin panel",
                     btn: "Details",
                     img: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
                 }
             },
             process: {
-                more: "See the full process",
-                s1: "Getting to know you",
-                d1: "We find out what your business needs and send you a written quote.",
+                more: "View the full process",
+                s1: "Discovery",
+                d1: "We assess what your business needs and send you a written quote.",
                 s2: "Design and build",
-                d2: "We design your site from scratch and show you the drafts as we go.",
+                d2: "We design your website from scratch and share drafts with you throughout.",
                 s3: "Launch",
-                d3: "We test it carefully on phones and computers, put it live and connect it to Google.",
+                d3: "We test thoroughly on phones and computers, launch the site and connect it to Google.",
                 s4: "Support",
-                d4: "After launch, we're one message away for updates, fixes and questions.",
-                headline: "How does a project work?"
+                d4: "After launch, we remain available for updates, fixes and questions.",
+                headline: "Our process"
             },
             trust: {
                 q1: "They didn't just build a website; they built a revenue engine. Our lead volume tripled in 3 months.",
                 q2: "Strategic, fast, and highly technical. The new platform is lightyears ahead of our old setup.",
-                headline: 'Trusted by Forward-Thinking Growth Brands',
+                headline: 'What our clients say',
             },
             cta: {
                 accent: "what we can do",
-                headline: "Let's see what we can do for your business.",
-                desc: "Tell us about your business in a few lines. We'll write back with what we'd do and what it costs. If it's not for you, that's fine too.",
+                headline: "Find out what we can do for your business.",
+                desc: "Tell us about your business in a few lines. We will reply with our recommendations and a cost estimate, with no obligation.",
                 primaryBtn: "Get a Free Quote",
-                secondaryBtn: "Write to Us"
+                secondaryBtn: "Contact Us"
             },
             xray: {
-                titlePart1: "A nice shop front is half the job.",
-                titleHighlight: "The other half is underneath",
-                subtitle: "Drag the slider. On the left is what your customers see; on the right is the code that takes their order and payment.",
+                titlePart1: "A polished storefront is only half the job.",
+                titleHighlight: "The other half is the engineering behind it",
+                subtitle: "Drag the slider. The left side shows what your customers see; the right side shows the code that processes their orders and payments.",
                 labelCore: "What runs underneath",
                 labelSurface: "What customers see",
                 node1: "Database",
@@ -401,8 +401,8 @@ const resources = {
             },
             footer: {
                 bigAccent: "yours",
-                big: "Let's make yours next.",
-                tag: "Websites, online stores, Google and ad services for businesses.",
+                big: "Let's build yours next.",
+                tag: "Websites, online stores, Google visibility and advertising for businesses.",
                 links: "Pages",
                 legal: "Legal",
                 privacy: "Privacy Policy",
@@ -410,45 +410,45 @@ const resources = {
                 rights: "All rights reserved."
             },
             about: {
-                titlePart1: "A small web studio ",
+                titlePart1: "A web studio ",
                 titleHighlight: "in Ankara.",
-                desc: "We build websites and online stores and help businesses get found on Google. Before we design anything, we want to know how your business runs.",
-                positioningTitle: "Keep it simple",
-                positioningDesc: "A website doesn't need to be complicated. It needs to load fast, work on a phone, show up on Google and make it easy to call, order or book. That's what we build, and we keep it easy for you to run.",
+                desc: "We design websites and online stores and help businesses get found on Google. Before we design anything, we take the time to understand how your business operates.",
+                positioningTitle: "Our approach",
+                positioningDesc: "A website does not need to be complicated. It needs to load quickly, work well on mobile, appear on Google and make it easy for customers to call, order or book. That is what we build, and we make sure it remains easy for you to manage.",
                 btn: "Get in Touch",
-                storyTitle: "How we started",
-                storyDesc1: "We kept meeting businesses that had paid for a nice-looking website and got no customers from it. Nobody could find it on Google, you couldn't call them from it on a phone, and it couldn't take an order.",
-                storyDesc2: "So we started WebCom to do the site, the Google side, the ads and the support afterwards in one place. We talk directly to whoever runs the business, by phone or on WhatsApp.",
-                valuesTitle: "How we work",
+                storyTitle: "Our story",
+                storyDesc1: "We repeatedly met businesses that had paid for an attractive website yet gained no customers from it. The site could not be found on Google, customers could not call from it on a phone, and it could not take orders.",
+                storyDesc2: "We founded WebCom to bring website design, Google visibility, advertising and ongoing support together under one roof. We work directly with business owners and decision-makers, by phone or WhatsApp.",
+                valuesTitle: "Our principles",
                 value1Title: "Clear communication",
-                value1Desc: "We skip the technical terms. You always know what we're doing and why.",
+                value1Desc: "We avoid technical jargon. You always know what we are doing and why.",
                 value2Title: "Transparent pricing",
-                value2Desc: "Every job is priced in writing before it starts. No surprise invoices.",
-                value3Title: "We stay after launch",
-                value3Desc: "Once your site is live, message us for changes, fixes or questions."
+                value2Desc: "Every project is quoted in writing before work begins, so there are no unexpected invoices.",
+                value3Title: "Support after launch",
+                value3Desc: "Once your website is live, you can contact us for changes, fixes or questions."
             },
             contact: {
-                title: "Let's talk about your project.",
-                desc: "A new site, an online store, or help with Google and ads… Tell us briefly what you need and we'll get back to you within one working day.",
-                formTitle: "Write to us",
+                title: "Let's discuss your project.",
+                desc: "Whether you need a new website, an online store or support with Google and advertising, tell us briefly what you need and we will respond within one working day.",
+                formTitle: "Send us a message",
                 fields: {
                     fname: "First name",
                     lname: "Last name",
                     email: "Email",
                     company: "Business name",
                     project: "Tell us about your project",
-                    projectPlaceholder: "For example: we'd like a site with our menu where customers can order on WhatsApp."
+                    projectPlaceholder: "For example: we would like a website with our menu where customers can order via WhatsApp."
                 },
                 btn: "Send Message",
                 sending: "Sending...",
-                sent: "Your message has reached us. We'll get back to you shortly.",
-                error: "Your message couldn't be sent. Please try again or email us directly.",
+                sent: "Thank you, your message has been received. We will be in touch shortly.",
+                error: "Your message could not be sent. Please try again or email us directly.",
                 infoTitle: "Contact details",
                 emailTitle: "Email",
                 officeTitle: "Location",
                 officeDesc: "Ankara, Türkiye",
-                callTitle: "Free first call",
-                callDesc: "Let's set up a 30-minute call at a time that suits you.",
+                callTitle: "Free initial consultation",
+                callDesc: "Schedule a 30-minute call at a time that suits you.",
                 callBtn: "Book a Call"
             },
             common: {
@@ -456,36 +456,36 @@ const resources = {
                 backHome: "Back to Home",
             },
             strategy: {
-                title: "Get a free quote",
-                subtitle: "Tell us a little about your business. We'll call you, look at where you are together and send you a written quote.",
-                successTitle: "Thank you, we've received your request.",
-                successDesc: "Within one working day we'll call or email you to set up a time to talk.",
-                noRisk: "Free and no obligation.",
-                titlePart1: "A free 30-minute call ",
+                title: "Request a free quote",
+                subtitle: "Tell us briefly about your business. We will call you, review your current position with you and send you a written quote.",
+                successTitle: "Thank you. We have received your request.",
+                successDesc: "Within one working day, we will call or email you to arrange a time to talk.",
+                noRisk: "Free, with no obligation.",
+                titlePart1: "A free 30-minute consultation ",
                 titleHighlight: "about your business.",
-                desc: "We review your current site and Google visibility, explain what we'd change and why, and send you a written quote.",
-                b1: "A short review of your current site",
-                b2: "How you show up on Google and Maps",
+                desc: "We review your current website and Google visibility, explain what we would change and why, and send you a written quote.",
+                b1: "A brief review of your current website",
+                b2: "Your visibility on Google and Maps",
                 b3: "A written quote for the work",
-                formTitle: "Book your call",
+                formTitle: "Book your consultation",
                 fields: {
                     fname: "First name",
                     lname: "Last name",
                     email: "Email",
                     company: "Business name",
                     goals: "How can we help?",
-                    goalsPlaceholder: "Tell us briefly about your business and what you'd like to change…"
+                    goalsPlaceholder: "Tell us briefly about your business and what you would like to improve…"
                 },
                 btn: "Request a Quote",
                 sending: "Sending...",
-                error: "The form didn't go through. Please try again.",
-                privacy: "We only use your details to contact you about this request.",
+                error: "The form could not be submitted. Please try again.",
+                privacy: "We use your details solely to respond to this request.",
                 fields_placeholder: {
                     fname: "John",
                     lname: "Doe",
                     email: "john@yourshop.com",
                     company: "Your Shop",
-                    project: "Tell us about your business and what you'd like to change..."
+                    project: "Tell us about your business and what you would like to improve..."
                 }
             }
         }
@@ -504,38 +504,38 @@ const resources = {
             },
             meta: {
                 workTitle: "İşlerimiz | WebCom, Ankara",
-                workDesc: "Çoğu Ankara’da olmak üzere dükkanlar ve işletmeler için yaptığımız web siteleri ve online mağazalar.",
+                workDesc: "Ankara başta olmak üzere farklı sektörlerdeki işletmeler için tasarladığımız web siteleri ve online mağazalar.",
                 homeTitle: "Web Tasarım, Online Mağaza ve SEO | WebCom",
-                homeDesc: "Ankara'da web tasarım ve online mağaza. Sitenizi yapar, Google'da bulunmanızı sağlar, reklamlarınızı yönetiriz. Yayından sonra güncellemeler de bizde.",
+                homeDesc: "Ankara'da web tasarım ve online mağaza. Sitenizi tasarlıyor, Google görünürlüğünüzü ve reklamlarınızı yönetiyor, yayından sonra da destek veriyoruz.",
                 aboutTitle: "Hakkımızda | WebCom",
-                aboutDesc: "Ankara'da bir web tasarım stüdyosuyuz. Önce işinizi tanırız, sonra sitenizi sıfırdan yaparız.",
+                aboutDesc: "Ankara merkezli bir web tasarım stüdyosuyuz. Her projeye işletmenizi tanıyarak başlıyor, sitenizi sıfırdan tasarlıyoruz.",
                 servicesTitle: "Hizmetlerimiz | WebCom",
                 servicesDesc: "Web sitesi, online mağaza, Google ve Haritalar görünürlüğü, reklam yönetimi, kurumsal kimlik ve otomasyon.",
-                processTitle: "Nasıl Çalışıyoruz | WebCom",
-                processDesc: "Bir web sitesi bizde dört adımda yapılır: tanışma, tasarım, test ve yayın. Sonrasında da güncellemeleri biz yaparız.",
-                blogTitle: "WebCom Blog | Satirik Teknoloji İçgörüleri",
-                blogDesc: "Özgüveni yetkinlikle karıştıran kurucular için kanaat önderliği içerikleri.",
+                processTitle: "Çalışma Sürecimiz | WebCom",
+                processDesc: "Web sitesi projelerini dört adımda yürütüyoruz: keşif, tasarım, test ve yayın. Yayından sonraki güncellemeleri de biz üstleniyoruz.",
+                blogTitle: "WebCom Blog | Teknoloji Dünyasına Mizahi Bir Bakış",
+                blogDesc: "Girişim ve teknoloji dünyasının klişelerini mizahi bir dille ele aldığımız yazılar.",
                 contactTitle: "İletişim | WebCom",
-                contactDesc: "Projenizi kısaca anlatın, bir iş günü içinde size net bir teklifle dönelim.",
+                contactDesc: "Projenizi kısaca anlatın. Bir iş günü içinde yazılı teklifimizi size iletelim.",
                 strategyTitle: "Ücretsiz Teklif Alın | WebCom",
-                strategyDesc: "Siteniz, Google görünürlüğünüz ya da online mağazanız için ücretsiz ve taahhütsüz bir ön görüşme."
+                strategyDesc: "Web siteniz, Google görünürlüğünüz veya online mağazanız için ücretsiz ve taahhütsüz bir ön görüşme."
             },
             processPage: {
-                titlePart1: "Nasıl ",
-                titleHighlight: "çalışıyoruz.",
-                subtitle: "Dört adım var. Her adımda ne yapacağımızı ve ne kadar tutacağını önceden söyleriz.",
+                titlePart1: "Çalışma ",
+                titleHighlight: "sürecimiz.",
+                subtitle: "Süreç dört adımdan oluşur. Her adımın kapsamını ve maliyetini işe başlamadan önce sizinle paylaşırız.",
                 step1Num: "Adım 01",
                 step1Title: "Tanışma ve keşif",
-                step1Desc: "Ya dükkanınıza geliyoruz ya da telefonda konuşuyoruz. Müşterileriniz kim, siteden ne bekliyorsunuz, önce bunu dinliyoruz. Sonra yazılı teklifi gönderiyoruz.",
+                step1Desc: "İşletmenizi yerinde ziyaret ediyor ya da telefonda görüşüyoruz. Önce müşteri kitlenizi ve siteden beklentilerinizi dinliyor, ardından yazılı teklifimizi iletiyoruz.",
                 step2Num: "Adım 02",
                 step2Title: "Tasarım ve geliştirme",
-                step2Desc: "Hazır şablon satın almıyoruz, her siteyi sıfırdan çiziyoruz. Taslakları size gösteriyoruz. Beğenmediğiniz yeri söylersiniz, değiştiririz.",
+                step2Desc: "Hazır şablon kullanmıyor, her siteyi sıfırdan tasarlıyoruz. Taslakları sizinle paylaşıyor ve geri bildirimleriniz doğrultusunda düzenliyoruz.",
                 step3Num: "Adım 03",
                 step3Title: "Test",
-                step3Desc: "Her sayfayı telefonda, tablette ve bilgisayarda açıp tek tek bakıyoruz. Formları doldurup ödemeyi deniyoruz. Yavaş açılan sayfa varsa yayından önce düzeltiyoruz.",
+                step3Desc: "Her sayfayı telefon, tablet ve bilgisayarda ayrı ayrı kontrol ediyoruz. Formları ve ödeme adımlarını test ediyor, yavaş açılan sayfaları yayından önce iyileştiriyoruz.",
                 step4Num: "Adım 04",
                 step4Title: "Yayın ve destek",
-                step4Desc: "Siteyi yayına alıp Google kaydınızı yapıyoruz. Sonra fiyat değişirse, yeni ürün gelirse ya da bir sayfa eklemek isterseniz WhatsApp'tan yazmanız yeterli."
+                step4Desc: "Sitenizi yayına alıyor ve Google kaydını tamamlıyoruz. Fiyat güncellemesi, yeni ürün ya da yeni sayfa gibi talepleriniz için WhatsApp üzerinden bize ulaşabilirsiniz."
             },
             blogPage: {
                 titlePart1: 'Kurumsal ',
@@ -628,7 +628,7 @@ const resources = {
                 }
             },
             work: {
-                arcSub: "Pet shop, dövme stüdyosu, pizzacı, elektrik firması… Yaptığımız sitelerin hepsi yayında, istediğinizi açıp bakabilirsiniz.",
+                arcSub: "Pet shop'tan dövme stüdyosuna, pizza restoranından elektrik taahhüt firmasına kadar farklı sektörlerde çalıştık. Tasarladığımız sitelerin tamamı yayında.",
                 arcAccent: "çalışan siteler",
                 arcTitle: "Gerçek işletmeler, çalışan siteler.",
                 reelPlay: "Showreel'i oynat",
@@ -636,18 +636,18 @@ const resources = {
                 reelLabel: "Showreel",
                 count_other: "{{count}} proje",
                 count_one: "{{count}} proje",
-                accent: "işlerden",
-                headline: "Yaptığımız işlerden bazıları",
+                accent: "çalışmalarımız",
+                headline: "Öne çıkan çalışmalarımız",
                 allLink: "Tüm çalışmalar",
                 pageTitle: "Çalışmalarımız",
-                pageSubtitle: "Her birine işletmeyi ve müşterilerini tanıyarak başladık. Üstüne tıklarsanız canlı site açılır.",
-                visit: "Siteyi aç",
+                pageSubtitle: "Her projeye işletmeyi ve müşterilerini tanıyarak başladık. Canlı siteyi görmek için projenin üzerine tıklayabilirsiniz.",
+                visit: "Siteyi ziyaret et",
                 demo: "Demo",
                 items: {
                     petshop6: {
                         type: "Pet shop",
                         place: "Bahçelievler, Ankara",
-                        desc: "Kedi ve köpek maması için online mağaza. Müşteri sepeti doldurup siparişi WhatsApp’tan onaylıyor. Ankara içi teslimat ücretsiz.",
+                        desc: "Kedi ve köpek maması satan online mağaza. Müşteriler sepeti oluşturup siparişi WhatsApp üzerinden onaylıyor; Ankara içi teslimat ücretsiz.",
                         tags: "Online mağaza · WhatsApp sipariş · Türkçe ve İngilizce"
                     },
                     blackinkart: {
@@ -659,19 +659,19 @@ const resources = {
                     piercingland: {
                         type: "Piercing mağazası",
                         place: "Bahçelievler, Ankara",
-                        desc: "Türkiye’nin her yerine gönderim yapan online mağaza. Kategoriler, hazır setler, materyal rehberleri ve bir piercing deneme sayfası var.",
+                        desc: "Türkiye geneline gönderim yapan online mağaza. Kategoriler, hazır setler, materyal rehberleri ve piercing deneme sayfası içeriyor.",
                         tags: "Online mağaza · Deneme sayfası · Türkçe ve İngilizce"
                     },
                     balkabagi: {
                         type: "Soğuk sıkım meyve suyu dükkanı",
                         place: "Bahçelievler, Ankara",
-                        desc: "Menü, dükkanın hikâyesi, yol tarifi ve arama butonu olan sade, renkli bir site.",
+                        desc: "Menü, dükkanın hikâyesi, yol tarifi ve arama butonu içeren sade ve renkli bir tanıtım sitesi.",
                         tags: "Web sitesi · Menü · Yol tarifi"
                     },
                     bagizza: {
                         type: "Baget pizza restoranı",
                         place: "Türkiye",
-                        desc: "Menü, kampanyalar, şubeler ve franchise sayfaları ile sipariş butonu olan marka sitesi.",
+                        desc: "Menü, kampanyalar, şubeler, franchise sayfaları ve sipariş butonu içeren marka sitesi.",
                         tags: "Web sitesi · Menü · Franchise"
                     },
                     zet: {
@@ -683,7 +683,7 @@ const resources = {
                     nukleon: {
                         type: "Laboratuvar cihazı üreticisi",
                         place: "İvedik OSB, Ankara",
-                        desc: "360° 3D ürün inceleme, filtre ve karşılaştırma özellikli ürün kataloğu. Demo olarak hazırlandı; sipariş kapalı.",
+                        desc: "360° 3D ürün inceleme, filtre ve karşılaştırma özellikli ürün kataloğu. Demo olarak hazırlanmıştır; sipariş alımı kapalıdır.",
                         tags: "Katalog · 3D ürün inceleme"
                     }
                 }
@@ -692,8 +692,8 @@ const resources = {
                 label: "Birlikte çalıştığımız işletmeler",
             },
             manifesto: {
-                badge: "Neden biz?",
-                text: "Biri sizi aradığında çoğu zaman ilk gördüğü şey telefonundaki sitenizdir. Menü açılmıyorsa ya da numaranızı bulamıyorsa bir sonraki dükkana geçer. O yüzden önce şuna bakıyoruz: site telefonda çabuk açılıyor mu, ne iş yaptığınız ilk ekranda anlaşılıyor mu? Sizi aramak da tek dokunuş olmalı.",
+                badge: "Önceliğimiz",
+                text: "Potansiyel bir müşterinin işletmenizle ilk teması çoğu zaman telefonunda açtığı web siteniz olur. Menü açılmıyor ya da iletişim bilgilerinize ulaşamıyorsa bir sonraki işletmeye geçer. Bu nedenle önce sitenin telefonda hızlı açılmasına ve ne iş yaptığınızın ilk ekranda anlaşılmasına odaklanıyoruz. Size ulaşmak ise tek dokunuşla mümkün olmalıdır.",
             },
             cards: {
                 menu: "Menü · Fiyatlar · İletişim",
@@ -704,7 +704,7 @@ const resources = {
             },
             tech: {
                 index: "Proje dizini",
-                reach: "Müşterileriniz neredeyse, orada",
+                reach: "Müşterilerinizin bulunduğu her yerde",
                 next: "Sıradaki proje",
                 preparing: "Sistem hazırlanıyor",
                 online: "Sistem çevrimiçi",
@@ -713,13 +713,13 @@ const resources = {
                 c1Text: "Telefonda hızlı açılan",
                 c1Accent: "bir web sitesi.",
                 c2Label: "Online mağaza",
-                c2Text: "Siz uyurken de sipariş alan",
+                c2Text: "Günün her saati sipariş alan",
                 c2Accent: "bir mağaza.",
                 c3Label: "Google ve Haritalar",
-                c3Text: "Yakınınızda arayan müşteri",
-                c3Accent: "önce sizi görsün.",
+                c3Text: "Yakınınızda arama yapan müşteriler",
+                c3Accent: "sizi kolayca bulsun.",
                 c4Label: "Reklam yönetimi",
-                c4Text: "Neye ne harcandığını gördüğünüz",
+                c4Text: "Harcamalarını şeffaf biçimde izlediğiniz",
                 c4Accent: "reklamlar.",
                 projects_one: "{{count}} canlı proje",
                 projects_other: "{{count}} canlı proje",
@@ -731,43 +731,43 @@ const resources = {
                 after: "",
                 words: "web sitesi.|online mağaza.|Google görünürlüğü.|reklam yönetimi.",
                 before: "İşletmeniz için",
-                photoCaption: "Mahallenizdeki dükkanlar için.",
+                photoCaption: "Yerel işletmeler için.",
                 accent: "web sitesi",
-                eyebrow: "Ankara’da bir web stüdyosu",
+                eyebrow: "Ankara merkezli web stüdyosu",
                 recentLabel: "Son işler:",
                 headline: "İşletmeniz için web sitesi ve online mağaza.",
-                subheadline: "İşletmeniz için web sitesi ve online mağaza yapıyoruz, Google'da bulunmanızı sağlıyoruz. Site yayına girdikten sonra da bir WhatsApp mesajıyla bize ulaşırsınız.",
+                subheadline: "İşletmeniz için web sitesi ve online mağaza tasarlıyor, Google'da bulunmanızı sağlıyoruz. Yayın sonrasındaki talepleriniz için WhatsApp üzerinden bize doğrudan ulaşabilirsiniz.",
                 primaryCta: "Ücretsiz Teklif Alın",
                 secondaryCta: "İşlerimizi Görün"
             },
             problem: {
-                headline1: "Çoğu dükkanın bir web sitesi var. ",
-                headlineHighlight: "Sadece pek bir işe yaramıyor.",
-                title1: "Bulunmuyor",
-                desc1: "İnsanlar \"yakınımdaki\" diye arıyor. Dükkanınız Google'da ya da Haritalar'da çıkmıyor, çıksa da bilgileri eski.",
-                title2: "Telefonda zor kullanılıyor",
-                desc2: "Ziyaretçilerin çoğu telefondan geliyor. Menü, fiyat ya da telefon numarası zor bulunuyorsa siteyi kapatıyorlar.",
-                title3: "Sipariş veya randevu yok",
-                desc3: "Müşteri siteden sipariş vermek, randevu almak ya da size yazmak istiyor. Yapamazsa başka birini arıyor.",
-                inlineCta: "Sizinkine bakalım"
+                headline1: "Birçok işletmenin bir web sitesi var. ",
+                headlineHighlight: "Ancak çoğu beklenen sonucu vermiyor.",
+                title1: "Aramalarda görünmüyor",
+                desc1: "Müşteriler \"yakınımdaki\" diye arama yapıyor. İşletmeniz Google'da veya Haritalar'da çıkmıyor ya da bilgileri güncel değil.",
+                title2: "Telefonda kullanımı zor",
+                desc2: "Ziyaretçilerin büyük kısmı telefondan geliyor. Menü, fiyat veya iletişim bilgileri kolayca bulunamadığında siteden ayrılıyorlar.",
+                title3: "Sipariş ve randevu alınamıyor",
+                desc3: "Müşteri siteden sipariş vermek, randevu almak ya da size ulaşmak istiyor. Bunu yapamadığında başka bir işletmeye yöneliyor.",
+                inlineCta: "Sitenizi değerlendirelim"
             },
             servicesMenu: {
                 accent: "tek ekipten",
-                headline: "Siteyi de reklamı da tek ekipten alın.",
+                headline: "Web sitesi ve reklam yönetimi tek ekipten.",
                 allLink: "Tüm hizmetler",
                 s1: "Web Sitesi",
-                d1: "Telefonda düzgün açılan bir site. Ne sattığınız, nerede olduğunuz ve sizi nasıl arayacakları ilk ekranda görünür.",
+                d1: "Telefonda hızlı açılan ve doğru görüntülenen bir site. Ne sattığınız, nerede olduğunuz ve size nasıl ulaşılacağı ilk ekranda görünür.",
                 s2: "Google ve Haritalar",
-                d2: "Yakınınızda arama yapan müşterilerin sizi bulması için Google İşletme profilinizi ve sitenizi birlikte düzenliyoruz.",
+                d2: "Yakınınızda arama yapan müşterilerin sizi bulabilmesi için Google İşletme Profilinizi ve sitenizi birlikte optimize ediyoruz.",
                 s3: "Reklam Yönetimi",
-                d3: "Google, Instagram ve Facebook reklamlarınızı bütçenize göre kuruyoruz. Her ay ne harcandığını ve karşılığında ne geldiğini sade bir raporla gönderiyoruz.",
+                d3: "Google, Instagram ve Facebook reklamlarınızı bütçenize göre kurup yönetiyoruz. Her ay harcamaları ve elde edilen sonuçları gösteren bir rapor sunuyoruz.",
                 s4: "Logo ve Kurumsal Kimlik",
-                d4: "Logonuz, renkleriniz, yazı tipiniz. Tabelada, menüde, kartvizitte ve Instagram'da aynı görünsün diye hepsini birlikte hazırlıyoruz.",
+                d4: "Logonuzu, renklerinizi ve yazı tiplerinizi bir bütün olarak hazırlıyoruz. Böylece tabelada, menüde, kartvizitte ve Instagram'da tutarlı bir görünüm elde edersiniz.",
                 s5: "Online Mağaza",
-                d5: "Kartla ödeme, stok takibi ve teslimat seçenekleri kurulu gelir. Size siparişleri hazırlamak kalır.",
+                d5: "Kartla ödeme, stok takibi ve teslimat seçenekleri kurulu olarak teslim edilir. Size yalnızca siparişleri hazırlamak kalır.",
                 s6: "Otomasyon",
-                d6: "Online randevu, WhatsApp sipariş formu, otomatik fatura gibi küçük araçlar. Her hafta elle yaptığınız işlerin bir kısmını bunlar yapar.",
-                learnMore: "Detayları gör"
+                d6: "Online randevu, WhatsApp sipariş formu ve otomatik fatura gibi araçlar kuruyoruz. Her hafta elle yürüttüğünüz işlerin bir bölümü bu araçlarla otomatik hale gelir.",
+                learnMore: "Ayrıntılı bilgi"
             },
             glitch: {
                 title: 'Sizin İçin İyi Web Siteleri Yapıyoruz',
@@ -785,11 +785,11 @@ const resources = {
             },
             servicesPage: {
                 title: "Hizmetlerimiz",
-                subtitle: "Site, Google, reklam ve logo işlerini aynı ekip yapıyor. Fiyat işin kapsamına göre değişiyor. Ne istediğinizi anlatın, teklifi yazıp gönderelim.",
+                subtitle: "Web sitesi, Google görünürlüğü, reklam ve kurumsal kimlik çalışmalarını aynı ekip yürütür. Fiyatlandırma işin kapsamına göre belirlenir. İhtiyacınızı paylaşın, yazılı teklifimizi iletelim.",
                 btn: "Teklif Alın",
                 s1: {
                     title: "Web Sitesi",
-                    desc: "Telefonda düzgün açılan bir site. Ne sattığınız, nerede olduğunuz ve sizi nasıl arayacakları ilk ekranda görünür.",
+                    desc: "Telefonda hızlı açılan ve doğru görüntülenen bir site. Ne sattığınız, nerede olduğunuz ve size nasıl ulaşılacağı ilk ekranda görünür.",
                     f1: "Mobil uyumlu tasarım",
                     f2: "Türkçe ve İngilizce sürüm",
                     f3: "Arama, harita ve WhatsApp butonları",
@@ -798,7 +798,7 @@ const resources = {
                 },
                 s2: {
                     title: "Google ve Haritalar",
-                    desc: "Yakınınızda arama yapan müşterilerin sizi bulması için Google İşletme profilinizi ve sitenizi birlikte düzenliyoruz.",
+                    desc: "Yakınınızda arama yapan müşterilerin sizi bulabilmesi için Google İşletme Profilinizi ve sitenizi birlikte optimize ediyoruz.",
                     f1: "Google İşletme profili",
                     f2: "Yerel anahtar kelimeler",
                     f3: "Site hızı ve teknik düzeltmeler",
@@ -807,7 +807,7 @@ const resources = {
                 },
                 s3: {
                     title: "Reklam Yönetimi",
-                    desc: "Google, Instagram ve Facebook reklamlarınızı bütçenize göre kuruyoruz. Her ay ne harcandığını ve karşılığında ne geldiğini sade bir raporla gönderiyoruz.",
+                    desc: "Google, Instagram ve Facebook reklamlarınızı bütçenize göre kurup yönetiyoruz. Her ay harcamaları ve elde edilen sonuçları gösteren bir rapor sunuyoruz.",
                     f1: "Google Ads",
                     f2: "Instagram ve Facebook reklamları",
                     f3: "Aylık sonuç raporu",
@@ -816,7 +816,7 @@ const resources = {
                 },
                 s4: {
                     title: "Logo ve Kurumsal Kimlik",
-                    desc: "Logonuz, renkleriniz, yazı tipiniz. Tabelada, menüde, kartvizitte ve Instagram'da aynı görünsün diye hepsini birlikte hazırlıyoruz.",
+                    desc: "Logonuzu, renklerinizi ve yazı tiplerinizi bir bütün olarak hazırlıyoruz. Böylece tabelada, menüde, kartvizitte ve Instagram'da tutarlı bir görünüm elde edersiniz.",
                     f1: "Logo tasarımı",
                     f2: "Renkler ve yazı tipleri",
                     f3: "Tabela, menü ve sosyal medya şablonları",
@@ -825,7 +825,7 @@ const resources = {
                 },
                 s5: {
                     title: "Online Mağaza",
-                    desc: "Kartla ödeme, stok takibi ve teslimat seçenekleri kurulu gelir. Size siparişleri hazırlamak kalır.",
+                    desc: "Kartla ödeme, stok takibi ve teslimat seçenekleri kurulu olarak teslim edilir. Size yalnızca siparişleri hazırlamak kalır.",
                     f1: "Ürün kataloğu",
                     f2: "Kartla ödeme",
                     f3: "Stok ve sipariş takibi",
@@ -834,7 +834,7 @@ const resources = {
                 },
                 s6: {
                     title: "Otomasyon",
-                    desc: "Online randevu, WhatsApp sipariş formu, otomatik fatura gibi küçük araçlar. Her hafta elle yaptığınız işlerin bir kısmını bunlar yapar.",
+                    desc: "Online randevu, WhatsApp sipariş formu ve otomatik fatura gibi araçlar kuruyoruz. Her hafta elle yürüttüğünüz işlerin bir bölümü bu araçlarla otomatik hale gelir.",
                     f1: "Online randevu",
                     f2: "WhatsApp ve form ile sipariş",
                     f3: "Basit yönetim paneli",
@@ -843,16 +843,16 @@ const resources = {
                 }
             },
             process: {
-                more: "Adımların ayrıntısı",
+                more: "Süreci ayrıntılı inceleyin",
                 s1: "Tanışma",
-                d1: "İşinizi ve ne istediğinizi dinliyoruz. Sonra yazılı bir teklif gönderiyoruz.",
+                d1: "İşletmenizi ve beklentilerinizi dinliyor, ardından yazılı teklifimizi iletiyoruz.",
                 s2: "Tasarım ve geliştirme",
-                d2: "Sitenizi sıfırdan tasarlıyoruz, taslakları her aşamada size gösteriyoruz.",
+                d2: "Sitenizi sıfırdan tasarlıyor, taslakları her aşamada sizinle paylaşıyoruz.",
                 s3: "Yayın",
-                d3: "Telefonda ve bilgisayarda deneyip yayına alıyoruz, Google kaydını da yapıyoruz.",
+                d3: "Telefon ve bilgisayarda test ettikten sonra yayına alıyor, Google kaydını tamamlıyoruz.",
                 s4: "Destek",
-                d4: "Sonradan bir değişiklik lazım olursa WhatsApp'tan yazın, biz yaparız.",
-                headline: "Bir proje nasıl ilerler?"
+                d4: "Yayından sonra ihtiyaç duyduğunuz değişiklikler için WhatsApp üzerinden bize ulaşabilirsiniz.",
+                headline: "Çalışma sürecimiz"
             },
             trust: {
                 q1: "Sadece bir web sitesi yapmadılar; bir gelir motoru kurdular. Lead hacmimiz 3 ayda üç katına çıktı.",
@@ -860,17 +860,17 @@ const resources = {
                 headline: 'Müşterilerimiz ne diyor',
             },
             cta: {
-                accent: "ne yapabileceğimize",
-                headline: "İşiniz için ne yapabileceğimize bir bakalım.",
-                desc: "Birkaç cümleyle işletmenizi anlatın. Ne yapacağımızı ve ne kadar tutacağını açıkça yazarız. Size uymazsa da sorun değil.",
+                accent: "neler yapabileceğimizi",
+                headline: "İşletmeniz için neler yapabileceğimizi konuşalım.",
+                desc: "İşletmenizi birkaç cümleyle anlatın. Yapılacak işleri ve maliyetini açık bir şekilde yazılı olarak iletelim. Teklifimiz sizi hiçbir şekilde bağlamaz.",
                 primaryBtn: "Ücretsiz Teklif Alın",
                 secondaryBtn: "Bize Yazın"
             },
             xray: {
-                titlePart1: "Güzel bir vitrin işin yarısı.",
-                titleHighlight: "Diğer yarısı altında",
-                subtitle: "Kaydırıcıyı sürükleyin. Solda müşterinin gördüğü, sağda siparişi ve ödemeyi alan kod var.",
-                labelCore: "Altta çalışan kısım",
+                titlePart1: "Güzel bir vitrin işin yarısıdır.",
+                titleHighlight: "Diğer yarısı altyapıdadır",
+                subtitle: "Kaydırıcıyı sürükleyin. Solda müşterinin gördüğü arayüz, sağda siparişi ve ödemeyi işleyen kod yer alıyor.",
+                labelCore: "Altyapı",
                 labelSurface: "Müşterinin gördüğü",
                 node1: "Veritabanı",
                 node2: "Önbellek",
@@ -882,7 +882,7 @@ const resources = {
             footer: {
                 bigAccent: "sizinki",
                 big: "Sıradaki site sizinki olsun.",
-                tag: "İşletmeler için web sitesi, online mağaza, Google ve reklam hizmetleri.",
+                tag: "İşletmeler için web sitesi, online mağaza, Google görünürlüğü ve reklam yönetimi.",
                 links: "Sayfalar",
                 legal: "Yasal",
                 privacy: "Gizlilik Politikası",
@@ -891,31 +891,31 @@ const resources = {
             },
             difference: {
                 title: "Şakaydı.",
-                desc: "Hâlâ pek çok site o ilk ekran gibi görünüyor. Bizimkiler öyle değil. Etrafa bir göz atın.",
+                desc: "Pek çok site hâlâ o ilk ekrandaki gibi görünüyor. Sitemizi inceleyerek farkı kendiniz görebilirsiniz.",
                 btn: "Siteyi göster",
                 ps: "(Not: Hayır, bilgisayarınızı hacklemedik.)"
             },
             about: {
                 titlePart1: "Ankara’da ",
                 titleHighlight: "bir web stüdyosu.",
-                desc: "Web sitesi, online mağaza ve Google işleri yapıyoruz. Türkiye’de ve Azerbaycan’da işletmelerle çalışıyoruz. İşe hep dükkanı ve sahibini tanıyarak başlıyoruz.",
-                positioningTitle: "İyi site nasıl olur?",
-                positioningDesc: "Karmaşık olması gerekmiyor. Telefonda çabuk açılsın, Google'da çıksın. Müşteri arayacaksa tek dokunuşla arasın, sipariş ya da randevu verecekse uğraşmasın. Biz bunları yapıyoruz ve yönetimini sizin kolayca kullanabileceğiniz kadar basit tutuyoruz.",
+                desc: "Web sitesi, online mağaza ve Google görünürlüğü alanlarında hizmet veriyoruz. Türkiye ve Azerbaycan’daki işletmelerle çalışıyor, her projeye işletmeyi ve sahibini tanıyarak başlıyoruz.",
+                positioningTitle: "Yaklaşımımız",
+                positioningDesc: "İyi bir sitenin karmaşık olması gerekmez. Telefonda hızlı açılmalı ve Google'da görünmelidir. Müşteri sizi tek dokunuşla arayabilmeli, sipariş veya randevu işlemlerini zahmetsizce tamamlayabilmelidir. Sitelerimizi bu ilkelerle tasarlıyor, yönetim panelini kolayca kullanabileceğiniz sadelikte tutuyoruz.",
                 btn: "Bize Ulaşın",
-                storyTitle: "Nasıl başladık",
-                storyDesc1: "Güzel görünen ama tek müşteri getirmeyen sitelere para veren çok işletme gördük. Ya Google'da çıkmıyorlardı ya da telefonda açınca numarayı bulmak bile zordu.",
-                storyDesc2: "WebCom'u bu yüzden kurduk. Siteyi, Google tarafını ve reklamları biz yapıyoruz, sonrasına da biz bakıyoruz. Arada aracı yok, işin sahibiyle doğrudan konuşuyoruz.",
+                storyTitle: "Hikâyemiz",
+                storyDesc1: "Görsel olarak özenli olduğu halde müşteri getirmeyen sitelere yatırım yapan pek çok işletmeyle karşılaştık. Bu siteler ya Google'da görünmüyordu ya da telefonda iletişim bilgilerine ulaşmak bile zordu.",
+                storyDesc2: "WebCom'u bu ihtiyaçtan yola çıkarak kurduk. Web sitesini, Google görünürlüğünü ve reklamları aynı ekip olarak yürütüyor, yayın sonrasındaki desteği de üstleniyoruz. Aracı olmadan doğrudan işletme sahibiyle çalışıyoruz.",
                 valuesTitle: "Çalışma ilkelerimiz",
                 value1Title: "Açık iletişim",
-                value1Desc: "Teknik terimlere boğmadan anlatırız. Neyi neden yaptığımızı her zaman bilirsiniz.",
+                value1Desc: "Teknik terimlere boğmadan, sade bir dille anlatırız. Hangi işi neden yaptığımızı her aşamada bilirsiniz.",
                 value2Title: "Şeffaf fiyat",
                 value2Desc: "Her iş, başlamadan önce yazılı olarak fiyatlandırılır. Sürpriz fatura olmaz.",
                 value3Title: "Kalıcı destek",
-                value3Desc: "Site yayına girdikten sonra da değişiklikleri ve düzeltmeleri biz yaparız. Aklınıza takılan bir şey olursa yazın."
+                value3Desc: "Yayın sonrasındaki değişiklik ve düzeltmeleri de biz üstleniyoruz. Sorularınız için bize dilediğiniz zaman yazabilirsiniz."
             },
             contact: {
                 title: "Projenizi konuşalım.",
-                desc: "Yeni site, online mağaza, Google ya da reklam. Ne lazımsa kısaca yazın, bir iş günü içinde dönelim.",
+                desc: "Yeni bir web sitesi, online mağaza, Google görünürlüğü veya reklam yönetimi ihtiyacınızı kısaca paylaşın. Bir iş günü içinde size dönüş yapıyoruz.",
                 formTitle: "Bize yazın",
                 fields: {
                     fname: "Ad",
@@ -923,11 +923,11 @@ const resources = {
                     email: "E-posta",
                     company: "İşletme adı",
                     project: "Projenizden bahsedin",
-                    projectPlaceholder: "Örneğin: menümüzün yer aldığı ve WhatsApp'tan sipariş alabildiğimiz bir site istiyoruz."
+                    projectPlaceholder: "Örneğin: Menümüzün yer aldığı ve WhatsApp üzerinden sipariş alabileceğimiz bir web sitesi istiyoruz."
                 },
                 btn: "Gönder",
                 sending: "Gönderiliyor...",
-                sent: "Mesajınız geldi. Bir iş günü içinde size döneriz.",
+                sent: "Mesajınız bize ulaştı. Bir iş günü içinde size dönüş yapacağız.",
                 error: "Mesajınız gönderilemedi. Lütfen tekrar deneyin ya da bize e-posta ile ulaşın.",
                 infoTitle: "İletişim bilgileri",
                 emailTitle: "E-posta",
@@ -943,13 +943,13 @@ const resources = {
             },
             strategy: {
                 title: "Ücretsiz teklif alın",
-                subtitle: "İşletmenizden kısaca bahsedin. Sizi arayıp durumu konuşalım, sonra yazılı teklifi gönderelim.",
+                subtitle: "İşletmenizden kısaca bahsedin. Sizi arayarak ihtiyaçlarınızı değerlendirelim, ardından yazılı teklifimizi iletelim.",
                 successTitle: "Teşekkürler, talebiniz bize ulaştı.",
                 successDesc: "Bir iş günü içinde sizi arayarak ya da e-posta göndererek uygun bir görüşme saati belirleyeceğiz.",
                 noRisk: "Ücretsiz ve taahhütsüz.",
                 titlePart1: "İşletmeniz hakkında ",
                 titleHighlight: "ücretsiz 30 dakikalık görüşme.",
-                desc: "Sitenize ve Google'daki durumunuza bakıyoruz. Neyi neden değiştirmenizi önerdiğimizi anlatıyoruz. Sonra yazılı teklif geliyor.",
+                desc: "Mevcut sitenizi ve Google'daki görünürlüğünüzü inceliyoruz. Önerdiğimiz değişiklikleri gerekçeleriyle açıklıyor, ardından yazılı teklifimizi iletiyoruz.",
                 b1: "Mevcut sitenizin kısa bir değerlendirmesi",
                 b2: "Google ve Haritalar'daki görünürlüğünüz",
                 b3: "Yapılacak işler için yazılı teklif",
@@ -960,7 +960,7 @@ const resources = {
                     email: "E-posta",
                     company: "İşletme adı",
                     goals: "Nasıl yardımcı olabiliriz?",
-                    goalsPlaceholder: "İşletmenizden ve değiştirmek istediğiniz şeylerden kısaca bahsedin…"
+                    goalsPlaceholder: "İşletmenizden ve değiştirmek istediğiniz konulardan kısaca bahsedin…"
                 },
                 btn: "Teklif İste",
                 sending: "Gönderiliyor...",
@@ -970,8 +970,8 @@ const resources = {
                     fname: "Ahmet",
                     lname: "Yılmaz",
                     email: "ahmet@dukkaniniz.com",
-                    company: "Dükkanınız",
-                    project: "İşletmenizden ve neyi değiştirmek istediğinizden bahsedin..."
+                    company: "İşletmenizin adı",
+                    project: "İşletmenizden ve değiştirmek istediğiniz konulardan bahsedin..."
                 }
             }
         }
@@ -982,7 +982,7 @@ const resources = {
                 home: "Ana Səhifə",
                 work: "İşlərimiz",
                 services: "Xidmətlər",
-                process: "Necə işləyirik",
+                process: "İş prosesi",
                 blog: "Bloq",
                 about: "Haqqımızda",
                 contact: "Əlaqə",
@@ -990,38 +990,38 @@ const resources = {
             },
             meta: {
                 workTitle: "Portfolio: hazırladığımız saytlar | WebCom",
-                workDesc: "Pet shop, restoran, döymə studiyası, elektrik şirkəti üçün hazırladığımız saytlar və onlayn mağazalar. Hamısı hazırda işləyir.",
+                workDesc: "Pet shop, restoran, döymə studiyası və elektrik şirkəti üçün hazırladığımız saytlar və onlayn mağazalar. Bütün layihələr fəaliyyətdədir.",
                 homeTitle: "Sayt sifarişi və hazırlanması, onlayn mağaza, SEO | WebCom",
-                homeDesc: "Sayt hazırlanması, onlayn mağaza və SEO. Ankaradayıq, Azərbaycan və Türkiyədəki bizneslərlə WhatsApp üzərindən işləyirik. Pulsuz təklif alın.",
+                homeDesc: "Sayt hazırlanması, onlayn mağaza və SEO. Ankarada yerləşən studiyamız Azərbaycan və Türkiyədəki bizneslərlə onlayn işləyir. Pulsuz təklif alın.",
                 aboutTitle: "Haqqımızda | WebCom veb studiyası",
-                aboutDesc: "Ankarada veb studiya. Sayt, onlayn mağaza və Google üzərində işləyirik. İşə biznesinizi tanımaqla başlayırıq.",
+                aboutDesc: "Ankarada yerləşən veb studiya. Sayt və onlayn mağaza hazırlayır, Google-da görünürlük üzərində işləyirik. Hər layihə biznesinizi tanımaqla başlayır.",
                 servicesTitle: "Xidmətlər: sayt hazırlanması, onlayn mağaza, SEO | WebCom",
                 servicesDesc: "Veb sayt və internet mağaza hazırlanması, Google və Xəritələrdə görünmə (SEO), Instagram və Google reklamları, loqo və korporativ üslub, avtomatlaşdırma.",
                 processTitle: "Sayt necə hazırlanır? İş prosesimiz | WebCom",
-                processDesc: "İlk zəngdən açılışa qədər dörd addım. Sayt açılandan sonra da əlaqədə qalırıq.",
+                processDesc: "İlk görüşdən saytın açılışına qədər dörd mərhələ. Açılışdan sonra da dəstək verməyə davam edirik.",
                 blogTitle: "WebCom Bloq | Texnologiya və Satira",
-                blogDesc: "Özünə inamı bacarıqla səhv salan startapçılar üçün faydalı (və acı) həqiqətlər.",
-                contactTitle: "Əlaqə: sayt sifarişi üçün yazın | WebCom",
-                contactDesc: "Sayt və ya onlayn mağaza üçün nə istədiyinizi qısaca yazın. Bir iş günü ərzində qiymətlə birlikdə cavab veririk.",
+                blogDesc: "WebCom bloqu: texnologiya, startaplar və korporativ dil haqqında satirik yazılar.",
+                contactTitle: "Əlaqə: sayt sifarişi üçün müraciət | WebCom",
+                contactDesc: "Sayt və ya onlayn mağaza ilə bağlı ehtiyacınızı qısaca yazın. Bir iş günü ərzində qiymət təklifimizi göndəririk.",
                 strategyTitle: "Saytın qiyməti nə qədərdir? Pulsuz təklif alın | WebCom",
-                strategyDesc: "Sayt, onlayn mağaza və ya SEO üçün pulsuz və öhdəliksiz qiymət təklifi alın. Biznesinizi danışın, nə edəcəyimizi və qiymətini yazaq."
+                strategyDesc: "Sayt, onlayn mağaza və ya SEO üçün pulsuz, öhdəliksiz təklif alın. Biznesiniz barədə qısa məlumat verin, iş planını və qiyməti yazılı göndərək."
             },
             processPage: {
-                titlePart1: "Necə ",
-                titleHighlight: "işləyirik.",
-                subtitle: "Cəmi dörd addımdır. Hər mərhələdə nə edildiyini və neçəyə başa gəldiyini əvvəlcədən bilirsiniz.",
+                titlePart1: "İş ",
+                titleHighlight: "prosesimiz.",
+                subtitle: "Proses dörd mərhələdən ibarətdir. Hər mərhələdə görüləcək işi və onun dəyərini əvvəlcədən bilirsiniz.",
                 step1Num: "Addım 01",
                 step1Title: "Tanışlıq və araşdırma",
-                step1Desc: "Telefonda, WhatsApp-da və ya görüntülü zənglə danışırıq. Nə satdığınızı, müştərinizin kim olduğunu, saytdan nə gözlədiyinizi soruşuruq. Sonra yazılı təklif göndəririk.",
+                step1Desc: "Telefon, WhatsApp və ya video zəng vasitəsilə görüşürük. Nə satdığınızı, müştərilərinizin kim olduğunu və saytdan gözləntilərinizi öyrənirik. Ardınca yazılı təklifimizi təqdim edirik.",
                 step2Num: "Addım 02",
                 step2Title: "Dizayn və hazırlanma",
-                step2Desc: "Hazır şablon götürmürük, dizaynı sıfırdan çəkirik. Qaralamaları sizə göndəririk, düzəlişləri birlikdə edirik.",
+                step2Desc: "Hazır şablonlardan istifadə etmirik, dizaynı sıfırdan hazırlayırıq. İlkin variantları sizinlə paylaşır, düzəlişləri birgə razılaşdırırıq.",
                 step3Num: "Addım 03",
-                step3Title: "Yoxlama",
-                step3Desc: "Hər səhifəni telefonda, planşetdə və kompüterdə açıb baxırıq. Formaları doldurub göndəririk, ödənişi sınaq sifarişi ilə yoxlayırıq. Saytın açılma sürətini də ölçürük.",
+                step3Title: "Test və yoxlama",
+                step3Desc: "Hər səhifəni telefonda, planşetdə və kompüterdə yoxlayırıq. Formaların düzgün işlədiyinə əmin olur, ödəniş sistemini sınaq sifarişi ilə test edirik. Saytın yüklənmə sürətini də ölçürük.",
                 step4Num: "Addım 04",
                 step4Title: "Açılış və dəstək",
-                step4Desc: "Saytı yayıma veririk, Google-a da təqdim edirik. Sonra qiymət dəyişəndə və ya yeni səhifə lazım olanda WhatsApp-dan yazırsınız, edirik."
+                step4Desc: "Saytı yayıma verir və Google-a təqdim edirik. Açılışdan sonra qiymət yeniləmələri, yeni səhifələr və digər dəyişikliklər üçün WhatsApp və ya telefon vasitəsilə bizə müraciət edə bilərsiniz."
             },
             blogPage: {
                 titlePart1: 'Korporativ ',
@@ -1114,44 +1114,44 @@ const resources = {
                 }
             },
             work: {
-                arcSub: "Pet shop, döymə studiyası, pizzeriya, elektrik şirkəti üçün hazırladığımız saytlar. Hamısı açıqdır, istədiyinizə girib baxın.",
+                arcSub: "Pet shop, döymə studiyası, pizzeriya və elektrik şirkəti üçün hazırladığımız saytlar. Bütün layihələr fəaliyyətdədir, onlarla birbaşa tanış ola bilərsiniz.",
                 arcAccent: "işləyən saytlar",
                 arcTitle: "Real bizneslər, işləyən saytlar.",
-                reelPlay: "Showreel-i oynat",
+                reelPlay: "Showreel-i başlat",
                 reelPause: "Showreel-i dayandır",
                 reelLabel: "Showreel",
                 count_other: "{{count}} layihə",
                 count_one: "{{count}} layihə",
-                accent: "işlərdən",
-                headline: "Gördüyümüz işlərdən bəziləri",
+                accent: "işlərimiz",
+                headline: "Seçilmiş işlərimiz",
                 allLink: "Bütün işlər",
                 pageTitle: "İşlərimiz",
-                pageSubtitle: "Hər birinə biznesin sahibi ilə oturub danışaraq başladıq. Layihəyə klikləyin, canlı sayt açılacaq.",
+                pageSubtitle: "Hər layihəyə biznes sahibi ilə ətraflı görüşərək başlamışıq. Canlı saytı açmaq üçün layihənin üzərinə klikləyin.",
                 visit: "Sayta keç",
                 demo: "Demo",
                 items: {
                     petshop6: {
                         type: "Pet shop",
                         place: "Bahçelievler, Ankara",
-                        desc: "Pişik və it yemi satan onlayn mağaza. Müştəri səbəti doldurur, sifarişi WhatsApp-da təsdiqləyir. Ankara daxilində çatdırılma pulsuzdur.",
+                        desc: "Pişik və it yemi satan onlayn mağaza. Müştəri səbəti doldurur, sifarişi WhatsApp vasitəsilə təsdiqləyir. Ankara daxilində çatdırılma pulsuzdur.",
                         tags: "Onlayn mağaza · WhatsApp sifarişi · Türk və ingilis dili"
                     },
                     blackinkart: {
                         type: "Döymə və pirsinq studiyası",
                         place: "Çankaya, Ankara",
-                        desc: "Portfolio, ustalar, gigiyena məlumatı, onlayn rezerv və 3D döymə önizləməsi olan studiya saytı.",
-                        tags: "Veb sayt · Rezerv · 3D önizləmə"
+                        desc: "Portfolio, ustalar, gigiyena qaydaları, onlayn rezervasiya və 3D döymə önizləməsi olan studiya saytı.",
+                        tags: "Veb sayt · Rezervasiya · 3D önizləmə"
                     },
                     piercingland: {
                         type: "Pirsinq mağazası",
                         place: "Bahçelievler, Ankara",
-                        desc: "Bütün Türkiyəyə göndərən onlayn mağaza: kateqoriyalar, hazır dəstlər, material bələdçiləri və pirsinqi sınamaq səhifəsi.",
+                        desc: "Bütün Türkiyəyə çatdırılma edən onlayn mağaza: kateqoriyalar, hazır dəstlər, material bələdçiləri və pirsinq üçün sınaq səhifəsi.",
                         tags: "Onlayn mağaza · Sınaq səhifəsi · Türk və ingilis dili"
                     },
                     balkabagi: {
                         type: "Təbii meyvə şirəsi dükanı",
                         place: "Bahçelievler, Ankara",
-                        desc: "Menyu, dükanın hekayəsi, yol təsviri və zəng düyməsi olan sadə, rəngli sayt.",
+                        desc: "Menyu, dükanın hekayəsi, yol təsviri və zəng düyməsi olan sadə və rəngli sayt.",
                         tags: "Veb sayt · Menyu · Yol təsviri"
                     },
                     bagizza: {
@@ -1169,7 +1169,7 @@ const resources = {
                     nukleon: {
                         type: "Laboratoriya avadanlığı istehsalçısı",
                         place: "İvedik OSB, Ankara",
-                        desc: "360° 3D məhsul baxışı, filtr və müqayisə imkanı olan məhsul kataloqu. Demo kimi hazırlanıb; sifariş bağlıdır.",
+                        desc: "360° 3D məhsul baxışı, filtr və müqayisə imkanları olan məhsul kataloqu. Demo layihə kimi hazırlanıb, sifariş funksiyası aktiv deyil.",
                         tags: "Kataloq · 3D məhsul baxışı"
                     }
                 }
@@ -1178,8 +1178,8 @@ const resources = {
                 label: "Birlikdə işlədiyimiz bizneslər",
             },
             manifesto: {
-                badge: "Niyə biz?",
-                text: "Kimsə sizi axtaranda çox vaxt ilk gördüyü şey telefonundakı saytınızdır. Menyu açılmırsa, telefon nömrənizi tapmırsa, növbətiyə keçir. Biz saytı o ilk saniyələr üçün qururuq: tez açılır, nə iş gördüyünüzü düz deyir, nömrənizə bir toxunuşla zəng gedir.",
+                badge: "Yanaşmamız",
+                text: "Potensial müştəri sizi axtaranda çox vaxt ilk gördüyü telefonundakı saytınız olur. Menyu açılmırsa və ya əlaqə nömrəsi tapılmırsa, o, növbəti nəticəyə keçir. Saytları məhz bu ilk saniyələri nəzərə alaraq hazırlayırıq: səhifə tez açılır və fəaliyyətinizi aydın təqdim edir, zəng etmək üçün isə bir toxunuş kifayətdir.",
             },
             cards: {
                 menu: "Menyu · Qiymətlər · Əlaqə",
@@ -1190,7 +1190,7 @@ const resources = {
             },
             tech: {
                 index: "Layihə siyahısı",
-                reach: "Müştəriləriniz haradadırsa, orada",
+                reach: "Müştərilərinizin olduğu hər yerdə",
                 next: "Növbəti layihə",
                 preparing: "Sistem hazırlanır",
                 online: "Sistem onlayndır",
@@ -1199,13 +1199,13 @@ const resources = {
                 c1Text: "Telefonda tez açılan, səliqəli",
                 c1Accent: "bir sayt.",
                 c2Label: "Onlayn mağaza",
-                c2Text: "Siz yatanda da sifariş qəbul edən",
+                c2Text: "Günün istənilən saatında sifariş qəbul edən",
                 c2Accent: "bir mağaza.",
                 c3Label: "Google və Xəritələr",
                 c3Text: "Yaxınlıqda axtaran müştəri",
                 c3Accent: "əvvəlcə sizi görsün.",
                 c4Label: "Reklam idarəetməsi",
-                c4Text: "Xərclənən hər manatın hesabını verən",
+                c4Text: "Xərclənən hər manatı hesabatla göstərən",
                 c4Accent: "reklamlar.",
                 projects_one: "{{count}} canlı layihə",
                 projects_other: "{{count}} canlı layihə",
@@ -1215,27 +1215,27 @@ const resources = {
             },
             hero: {
                 after: "",
-                words: "veb sayt.|onlayn mağaza.|Google görünürlüyü.|satan reklamlar.",
+                words: "veb sayt.|onlayn mağaza.|Google görünürlüyü.|nəticə verən reklamlar.",
                 before: "Biznesiniz üçün",
-                photoCaption: "Məhəllənizdəki mağazalar üçün.",
+                photoCaption: "Yerli bizneslər üçün.",
                 accent: "veb sayt",
-                eyebrow: "Ankarada veb studiya",
+                eyebrow: "Ankarada yerləşən veb studiya",
                 recentLabel: "Son işlər:",
                 headline: "Biznesiniz üçün veb sayt və onlayn mağaza.",
-                subheadline: "Sayt və onlayn mağaza hazırlayırıq, Google-da tapılmağınıza kömək edirik. Sayt açılandan sonra da WhatsApp-da bir mesaj uzağındayıq.",
+                subheadline: "Sayt və onlayn mağaza hazırlayır, Google-da tapılmağınıza kömək edirik. Açılışdan sonra da WhatsApp və telefon vasitəsilə dəstək veririk.",
                 primaryCta: "Pulsuz təklif alın",
                 secondaryCta: "İşlərimizə baxın"
             },
             problem: {
                 headline1: "Əksər mağazaların artıq saytı var. ",
-                headlineHighlight: "Sadəcə o, çox iş görmür.",
-                title1: "Tapılmır",
-                desc1: "İnsanlar \"yaxınlıqda\" deyə axtarır, mağazanız isə Google-da və ya Xəritələrdə yoxdur, ya da məlumatlar köhnədir.",
-                title2: "Telefonda istifadəsi çətindir",
-                desc2: "Ziyarətçilərin çoxu telefondan gəlir. Menyu, qiymət və ya telefon nömrəsi çətin tapılırsa, saytı bağlayırlar.",
-                title3: "Sifariş və ya rezerv yoxdur",
-                desc3: "Müştəri saytdan sifariş vermək, vaxt götürmək və ya sizə yazmaq istəyir. Bacarmırsa, başqasına zəng edir.",
-                inlineCta: "Sizinkinə baxaq"
+                headlineHighlight: "Lakin bu saytlar çox vaxt nəticə vermir.",
+                title1: "Axtarışda görünmür",
+                desc1: "İnsanlar \"yaxınlıqda\" sözü ilə axtarış edir, mağazanız isə Google-da və ya Xəritələrdə görünmür, yaxud məlumatlar köhnəlib.",
+                title2: "Mobil cihazda istifadəsi çətindir",
+                desc2: "Ziyarətçilərin əksəriyyəti telefondan daxil olur. Menyu, qiymətlər və ya əlaqə nömrəsi çətin tapılırsa, saytı tərk edirlər.",
+                title3: "Sifariş və rezervasiya imkanı yoxdur",
+                desc3: "Müştəri saytdan sifariş vermək, görüş vaxtı təyin etmək və ya sizinlə əlaqə saxlamaq istəyir. Bu mümkün olmadıqda, rəqibinizə müraciət edir.",
+                inlineCta: "Saytınızı qiymətləndirək"
             },
             glitch: {
                 title: 'Sizin üçün mükəmməl saytlar qururuq',
@@ -1253,29 +1253,29 @@ const resources = {
             },
             servicesMenu: {
                 accent: "bir komandadan",
-                headline: "Sayt, Google, reklam: hamısı bir komandadan.",
+                headline: "Sayt, Google və reklam bir komandadan.",
                 allLink: "Bütün xidmətlər",
                 s1: "Veb sayt",
-                d1: "Telefonda rahat açılan sayt. Nə satdığınız, ünvanınız və nömrəniz elə ilk ekranda görünür.",
+                d1: "Telefonda rahat açılan sayt. Nə satdığınız, ünvanınız və əlaqə nömrəniz ilk ekranda görünür.",
                 s2: "Google və Xəritələr",
-                d2: "Yaxınlıqda axtaran adam sizi tapsın deyə Google Biznes profilinizi və saytınızı birlikdə qaydaya salırıq.",
+                d2: "Yaxınlıqda axtarış edən müştərilərin sizi tapması üçün Google Biznes profilinizi və saytınızı birlikdə optimallaşdırırıq.",
                 s3: "Reklam idarəetməsi",
-                d3: "Google, Instagram və Facebook reklamlarını büdcənizə görə qururuq. Hansı reklamın nə gətirdiyini hər ay sadə dillə yazırıq.",
-                s4: "Loqo və korporativ kimlik",
-                d4: "Loqo, rənglər, şriftlər. Lövhədə, menyuda, Instagram-da və vizit kartında eyni cür görünürsünüz.",
+                d3: "Google, Instagram və Facebook reklamlarını büdcənizə uyğun qururuq. Hər reklamın nəticəsini aylıq hesabatda aydın şəkildə təqdim edirik.",
+                s4: "Loqo və korporativ üslub",
+                d4: "Loqo, rəng palitrası və şriftlər. Biznesiniz lövhədə, menyuda, Instagram-da və vizit kartında vahid üslubda təqdim olunur.",
                 s5: "Onlayn mağaza",
-                d5: "Kartla ödəniş, stok izləmə, çatdırılma seçimləri. Mağazanı biz qururuq, siz sifarişlərlə məşğul olursunuz.",
+                d5: "Kartla ödəniş, stok izləmə və çatdırılma seçimləri. Mağazanın texniki tərəfini biz qururuq, siz isə sifarişlərə diqqət ayırırsınız.",
                 s6: "Avtomatlaşdırma",
-                d6: "Onlayn rezerv, WhatsApp sifariş forması, avtomatik faktura… Hər həftə vaxtınızı alan işləri sizin yerinizə görən kiçik alətlər.",
-                learnMore: "Ətraflı bax"
+                d6: "Onlayn rezervasiya, WhatsApp sifariş forması və avtomatik faktura. Hər həftə vaxtınızı alan təkrarlanan işləri avtomatlaşdıran sadə alətlər.",
+                learnMore: "Ətraflı"
             },
             servicesPage: {
                 title: "Xidmətlərimiz",
-                subtitle: "Sayt, Google və reklam barədə eyni adamlarla danışırsınız. Qiymət işin həcminə görə çıxır. Nə lazım olduğunu yazın, təklif hazırlayaq.",
+                subtitle: "Sayt, Google və reklam məsələlərində vahid komanda ilə işləyirsiniz. Qiymət işin həcminə görə müəyyən olunur. Ehtiyacınızı yazın, sizə uyğun təklif hazırlayaq.",
                 btn: "Təklif alın",
                 s1: {
                     title: "Veb sayt",
-                    desc: "Telefonda rahat açılan sayt. Nə satdığınız, ünvanınız və nömrəniz elə ilk ekranda görünür.",
+                    desc: "Telefonda rahat açılan sayt. Nə satdığınız, ünvanınız və əlaqə nömrəniz ilk ekranda görünür.",
                     f1: "Mobil uyğun dizayn",
                     f2: "Türk və ingilis dilində versiya",
                     f3: "Zəng, xəritə və WhatsApp düymələri",
@@ -1284,16 +1284,16 @@ const resources = {
                 },
                 s2: {
                     title: "Google və Xəritələr",
-                    desc: "Yaxınlıqda axtaran adam sizi tapsın deyə Google Biznes profilinizi və saytınızı birlikdə qaydaya salırıq.",
+                    desc: "Yaxınlıqda axtarış edən müştərilərin sizi tapması üçün Google Biznes profilinizi və saytınızı birlikdə optimallaşdırırıq.",
                     f1: "Google Biznes profili",
                     f2: "Yerli açar sözlər",
-                    f3: "Saytın sürəti və texniki düzəlişlər",
+                    f3: "Sayt sürətinin artırılması və texniki düzəlişlər",
                     btn: "Ətraflı",
                     img: "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&q=80&w=800"
                 },
                 s3: {
                     title: "Reklam idarəetməsi",
-                    desc: "Google, Instagram və Facebook reklamlarını büdcənizə görə qururuq. Hansı reklamın nə gətirdiyini hər ay sadə dillə yazırıq.",
+                    desc: "Google, Instagram və Facebook reklamlarını büdcənizə uyğun qururuq. Hər reklamın nəticəsini aylıq hesabatda aydın şəkildə təqdim edirik.",
                     f1: "Google Ads",
                     f2: "Instagram və Facebook reklamları",
                     f3: "Aylıq nəticə hesabatı",
@@ -1301,8 +1301,8 @@ const resources = {
                     img: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800"
                 },
                 s4: {
-                    title: "Loqo və korporativ kimlik",
-                    desc: "Loqo, rənglər, şriftlər. Lövhədə, menyuda, Instagram-da və vizit kartında eyni cür görünürsünüz.",
+                    title: "Loqo və korporativ üslub",
+                    desc: "Loqo, rəng palitrası və şriftlər. Biznesiniz lövhədə, menyuda, Instagram-da və vizit kartında vahid üslubda təqdim olunur.",
                     f1: "Loqo dizaynı",
                     f2: "Rənglər və şriftlər",
                     f3: "Lövhə, menyu və sosial media şablonları",
@@ -1311,7 +1311,7 @@ const resources = {
                 },
                 s5: {
                     title: "Onlayn mağaza",
-                    desc: "Kartla ödəniş, stok izləmə, çatdırılma seçimləri. Mağazanı biz qururuq, siz sifarişlərlə məşğul olursunuz.",
+                    desc: "Kartla ödəniş, stok izləmə və çatdırılma seçimləri. Mağazanın texniki tərəfini biz qururuq, siz isə sifarişlərə diqqət ayırırsınız.",
                     f1: "Məhsul kataloqu",
                     f2: "Kartla ödəniş",
                     f3: "Stok və sifariş izləmə",
@@ -1320,8 +1320,8 @@ const resources = {
                 },
                 s6: {
                     title: "Avtomatlaşdırma",
-                    desc: "Onlayn rezerv, WhatsApp sifariş forması, avtomatik faktura… Hər həftə vaxtınızı alan işləri sizin yerinizə görən kiçik alətlər.",
-                    f1: "Onlayn rezerv",
+                    desc: "Onlayn rezervasiya, WhatsApp sifariş forması və avtomatik faktura. Hər həftə vaxtınızı alan təkrarlanan işləri avtomatlaşdıran sadə alətlər.",
+                    f1: "Onlayn rezervasiya",
                     f2: "WhatsApp və forma ilə sifariş",
                     f3: "Sadə idarəetmə paneli",
                     btn: "Ətraflı",
@@ -1329,34 +1329,34 @@ const resources = {
                 }
             },
             process: {
-                more: "Prosesi ətraflı izləyin",
+                more: "İş prosesi haqqında ətraflı",
                 s1: "Tanışlıq",
-                d1: "Biznesinizi dinləyirik, nə lazım olduğunu birlikdə dəqiqləşdiririk. Sonra yazılı təklif göndəririk.",
+                d1: "Biznesinizi dinləyir, ehtiyaclarınızı birlikdə dəqiqləşdiririk. Ardınca yazılı təklif göndəririk.",
                 s2: "Dizayn və hazırlanma",
-                d2: "Dizaynı sıfırdan çəkirik. Hər qaralamanı sizə göndəririk, baxıb fikrinizi deyirsiniz.",
-                s3: "Yayım",
-                d3: "Telefonda və kompüterdə yoxlayırıq, sonra saytı açıb Google-a təqdim edirik.",
+                d2: "Dizaynı sıfırdan hazırlayırıq. Hər mərhələni sizinlə paylaşır, rəyinizə əsasən düzəlişlər edirik.",
+                s3: "Açılış",
+                d3: "Saytı telefonda və kompüterdə yoxlayır, sonra yayıma verib Google-a təqdim edirik.",
                 s4: "Dəstək",
-                d4: "Açılışdan sonra düzəliş və ya sual olsa, WhatsApp-dan yazırsınız.",
-                headline: "Layihə necə irəliləyir?"
+                d4: "Açılışdan sonra düzəliş və ya suallarınız üçün WhatsApp və ya telefon vasitəsilə bizə müraciət edə bilərsiniz.",
+                headline: "Layihənin mərhələləri"
             },
             trust: {
                 q1: "Onlar sadəcə veb sayt yox, real gəlir mühərriki qurdular. Müştəri sayımız 3 ay içində üç dəfə artdı.",
                 q2: "Strateji, sürətli və yüksək dərəcədə peşəkar. Yeni platformamız köhnə sistemimizdən işıq illəri qədər öndədir.",
-                headline: 'Dünya Səviyyəli Brendlərin Güvən Seçimi',
+                headline: 'Müştərilərimizin rəyləri',
             },
             cta: {
-                accent: "nə edə biləcəyimizə",
-                headline: "Biznesiniz üçün nə edə biləcəyimizə baxaq.",
-                desc: "Bir neçə cümlə ilə biznesinizi danışın. Nə edəcəyimizi və neçəyə başa gələcəyini açıq yazırıq. Sizə uyğun gəlməsə də problem deyil.",
+                accent: "müzakirə edək",
+                headline: "Layihənizi müzakirə edək.",
+                desc: "Biznesiniz haqqında qısa məlumat verin. Görüləcək işləri və onların dəyərini yazılı şəkildə aydın təqdim edirik. Təklif heç bir öhdəlik yaratmır.",
                 primaryBtn: "Pulsuz təklif alın",
                 secondaryBtn: "Bizə yazın"
             },
             xray: {
                 titlePart1: "Gözəl vitrin işin yarısıdır.",
-                titleHighlight: "Qalan yarısı altdadır",
-                subtitle: "Sürgünü çəkin. Solda müştərinin gördüyü, sağda isə sifarişi və ödənişi qəbul edən kod var.",
-                labelCore: "Altda işləyən hissə",
+                titleHighlight: "Digər yarısı arxa tərəfdədir",
+                subtitle: "Sürgünü hərəkət etdirin. Solda müştərinin gördüyü interfeys, sağda isə sifarişləri və ödənişləri qəbul edən kod yer alır.",
+                labelCore: "Arxa tərəf",
                 labelSurface: "Müştərinin gördüyü",
                 node1: "Verilənlər bazası",
                 node2: "Keş",
@@ -1378,43 +1378,43 @@ const resources = {
 
             difference: {
                 title: "Bu, zarafat idi.",
-                desc: "Hələ də bir çox sayt o ilk ekrana bənzəyir. Bizimkilər belə deyil. Buyurun, baxın.",
+                desc: "Təəssüf ki, bir çox sayt hələ də o ilk ekrana bənzəyir. Hazırladığımız saytlarla aşağıda tanış ola bilərsiniz.",
                 btn: "Saytı göstər",
-                ps: "(P.S. Narahat olmayın, kompüterinizi hakləmədik.)"
+                ps: "(P.S. Narahat olmayın, kompüterinizə heç bir müdaxilə olunmayıb.)"
             },
             about: {
-                titlePart1: "Ankarada ",
-                titleHighlight: "bir veb studiya.",
-                desc: "Türkiyə və Azərbaycandakı bizneslər üçün sayt və onlayn mağaza hazırlayırıq, onları Google-da tapılan edirik. İşə biznesin özünü tanımaqla başlayırıq.",
-                positioningTitle: "Yaxşı sayt necə olur?",
-                positioningDesc: "Mürəkkəb olması lazım deyil. Tez açılsın, telefonda rahat oxunsun, Google-da tapılsın. Müştəri zəng etmək, sifariş vermək ya da vaxt götürmək istəyəndə düyməni axtarmasın. Biz belə saytlar qururuq və idarəsini sadə saxlayırıq.",
+                titlePart1: "Ankarada yerləşən ",
+                titleHighlight: "veb studiya.",
+                desc: "Türkiyə və Azərbaycandakı bizneslər üçün sayt və onlayn mağaza hazırlayır, onların Google-da görünürlüyü üzərində işləyirik. Hər layihəyə biznesin özünü tanımaqla başlayırıq.",
+                positioningTitle: "Yanaşmamız",
+                positioningDesc: "Yaxşı saytın mürəkkəb olması vacib deyil. O, tez açılmalı, telefonda rahat oxunmalı və Google-da tapılmalıdır. Müştəri zəng etmək, sifariş vermək və ya görüş təyin etmək istəyəndə lazımi düyməni axtarmamalıdır. Biz məhz belə saytlar hazırlayır, onların idarə olunmasını sadə saxlayırıq.",
                 btn: "Bizimlə əlaqə",
-                storyTitle: "Necə başladıq",
-                storyDesc1: "Çox biznes sahibinin gözəl görünən, amma bir müştəri də gətirməyən sayta pul verdiyini gördük. Sayt Google-da çıxmırdı, telefondan zəng etmək olmurdu, sifariş götürmürdü.",
-                storyDesc2: "WebCom-u buna görə açdıq. Saytı da, Google tərəfini də, reklamı da özümüz edirik və biznesin sahibi ilə birbaşa danışırıq. Sayt açılandan sonra da telefonumuz açıqdır.",
+                storyTitle: "Hekayəmiz",
+                storyDesc1: "Bir çox biznes sahibinin gözəl görünən, lakin müştəri gətirməyən saytlara vəsait xərclədiyini müşahidə etdik. Həmin saytlar Google-da görünmür, telefondan zəng etməyə imkan vermir və sifariş qəbul etmirdi.",
+                storyDesc2: "WebCom bu səbəbdən yarandı. Saytın hazırlanmasını, Google-da görünürlüyü və reklamı özümüz həyata keçirir, biznes sahibi ilə birbaşa işləyirik. Açılışdan sonra da əlaqədə qalırıq.",
                 valuesTitle: "İş prinsiplərimiz",
                 value1Title: "Aydın ünsiyyət",
-                value1Desc: "Texniki terminlərlə yox, sizin dilinizdə danışırıq. Nəyi niyə etdiyimizi həmişə bilirsiniz.",
+                value1Desc: "Texniki terminlərdən qaçır, anlaşıqlı dildə danışırıq. Hər addımın səbəbini əvvəlcədən izah edirik.",
                 value2Title: "Şəffaf qiymət",
-                value2Desc: "Hər iş başlamazdan əvvəl yazılı şəkildə qiymətləndirilir. Gözlənilməz faktura olmur.",
-                value3Title: "Açılışdan sonra da",
-                value3Desc: "Sayt yayıma çıxandan sonra dəyişiklik, düzəliş və ya sual üçün bizə yaza bilərsiniz."
+                value2Desc: "Hər iş başlamazdan əvvəl yazılı şəkildə qiymətləndirilir. Razılaşdırılmamış əlavə ödəniş tələb olunmur.",
+                value3Title: "Açılışdan sonrakı dəstək",
+                value3Desc: "Sayt yayıma çıxdıqdan sonra dəyişiklik, düzəliş və suallarınız üçün bizə müraciət edə bilərsiniz."
             },
             contact: {
-                title: "Layihənizi danışaq.",
-                desc: "Yeni sayt, onlayn mağaza, yaxud Google və reklam dəstəyi… Ehtiyacınızı qısaca yazın, bir iş günü ərzində sizə cavab verək.",
+                title: "Layihənizi müzakirə edək.",
+                desc: "Yeni sayt, onlayn mağaza, Google və ya reklam dəstəyi ilə bağlı ehtiyacınızı qısaca yazın. Bir iş günü ərzində sizə cavab veririk.",
                 formTitle: "Bizə yazın",
                 fields: {
                     fname: "Ad",
                     lname: "Soyad",
                     email: "E-poçt",
                     company: "Biznesin adı",
-                    project: "Layihənizdən danışın",
-                    projectPlaceholder: "Məsələn: menyumuzun olduğu və WhatsApp-dan sifariş qəbul edə biləcəyimiz sayt istəyirik."
+                    project: "Layihəniz haqqında",
+                    projectPlaceholder: "Məsələn: menyumuzu təqdim edən və WhatsApp vasitəsilə sifariş qəbul edən sayt istəyirik."
                 },
                 btn: "Mesajı göndər",
                 sending: "Göndərilir...",
-                sent: "Mesajınız bizə çatdı. Tezliklə sizə cavab verəcəyik.",
+                sent: "Mesajınız qəbul edildi. Ən qısa zamanda sizinlə əlaqə saxlayacağıq.",
                 error: "Mesajınız göndərilmədi. Zəhmət olmasa, yenidən cəhd edin və ya bizə e-poçtla yazın.",
                 infoTitle: "Əlaqə məlumatları",
                 emailTitle: "E-poçt",
@@ -1430,13 +1430,13 @@ const resources = {
             },
             strategy: {
                 title: "Pulsuz təklif alın",
-                subtitle: "Biznesinizdən qısaca yazın. Zəng edib vəziyyətə birlikdə baxaq, sonra yazılı təklif göndərək.",
+                subtitle: "Biznesiniz haqqında qısa məlumat verin. Zəng edərək vəziyyəti birlikdə qiymətləndirək, ardınca yazılı təklif göndərək.",
                 successTitle: "Təşəkkürlər, sorğunuz bizə çatdı.",
                 successDesc: "Bir iş günü ərzində zəng edərək və ya e-poçt göndərərək uyğun görüş vaxtı təyin edəcəyik.",
                 noRisk: "Pulsuz və öhdəliksiz.",
                 titlePart1: "Biznesiniz haqqında ",
                 titleHighlight: "pulsuz 30 dəqiqəlik görüş.",
-                desc: "Saytınıza və Google-da necə göründüyünüzə baxırıq. Nəyi dəyişmək lazımdırsa, səbəbini də deyirik. Sonra yazılı təklif göndəririk.",
+                desc: "Saytınızı və Google-da necə göründüyünüzü təhlil edirik. Dəyişdirilməli olan məqamları səbəbləri ilə izah edir, sonra yazılı təklif göndəririk.",
                 b1: "Mövcud saytınızın qısa qiymətləndirilməsi",
                 b2: "Google və Xəritələrdə görünürlüyünüz",
                 b3: "Görüləcək işlər üçün yazılı təklif",
@@ -1447,9 +1447,9 @@ const resources = {
                     email: "E-poçt",
                     company: "Biznesin adı",
                     goals: "Necə kömək edə bilərik?",
-                    goalsPlaceholder: "Biznesinizdən və dəyişmək istədiklərinizdən qısaca danışın…"
+                    goalsPlaceholder: "Biznesiniz və dəyişmək istədiyiniz məqamlar barədə qısa məlumat verin…"
                 },
-                btn: "Təklif istə",
+                btn: "Təklif istəyin",
                 sending: "Göndərilir...",
                 error: "Forma göndərilmədi. Zəhmət olmasa, yenidən cəhd edin.",
                 privacy: "Məlumatlarınızı yalnız bu sorğu ilə bağlı sizinlə əlaqə saxlamaq üçün istifadə edirik.",
@@ -1458,7 +1458,7 @@ const resources = {
                     lname: "Məmmədov",
                     email: "anar@magazaniz.az",
                     company: "Mağazanız",
-                    project: "Biznesiniz və nəyi dəyişmək istədiyiniz barədə yazın..."
+                    project: "Biznesiniz və dəyişmək istədiyiniz məqamlar barədə yazın..."
                 }
             }
         }
