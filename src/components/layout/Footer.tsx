@@ -1,11 +1,15 @@
 import { useTranslation } from 'react-i18next';
+import { useLocation } from 'react-router-dom';
 import Link from '../ui/LangLink';
 import { ArrowRight, Instagram, Linkedin, Mail, MapPin } from 'lucide-react';
 import AnimatedTitle from '../ui/AnimatedTitle';
+import { venturesCopy } from '../../data/ventures';
+import { langFromPath } from '../../i18n/lang';
 import classes from './Footer.module.css';
 
 export default function Footer() {
     const { t, i18n } = useTranslation();
+    const projectsLabel = venturesCopy[langFromPath(useLocation().pathname)].nav;
     return (
         <footer className={classes.footer}>
             <div className="container">
@@ -30,6 +34,7 @@ export default function Footer() {
                         <h2 className={classes.heading}>{t('footer.links')}</h2>
                         <ul className={classes.linkList}>
                             <li><Link to="/work">{t('nav.work')}</Link></li>
+                            <li><Link to="/projects">{projectsLabel}</Link></li>
                             <li><Link to="/services">{t('nav.services')}</Link></li>
                             <li><Link to="/process">{t('nav.process')}</Link></li>
                             <li><Link to="/blog">{t('nav.blog')}</Link></li>

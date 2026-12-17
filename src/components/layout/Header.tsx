@@ -1,9 +1,10 @@
 import { useState, useEffect, useRef } from 'react';
 import { useLocation, useNavigate } from 'react-router-dom';
-import { localize, stripLang } from '../../i18n/lang';
+import { langFromPath, localize, stripLang } from '../../i18n/lang';
 import Link from '../ui/LangLink';
 import { useTranslation } from 'react-i18next';
 import { Globe, ChevronDown, Menu, X } from 'lucide-react';
+import { venturesCopy } from '../../data/ventures';
 import classes from './Header.module.css';
 
 export default function Header() {
@@ -84,6 +85,7 @@ export default function Header() {
                 <nav className={`${classes.nav} ${menuOpen ? classes.navMobileVisible : ''}`}>
                     {[
                         { to: '/work', label: t('nav.work') },
+                        { to: '/projects', label: venturesCopy[langFromPath(location.pathname)].nav },
                         { to: '/services', label: t('nav.services') },
                         { to: '/process', label: t('nav.process') },
                         i18n.language === 'az' ? { to: '/guides', label: 'Bələdçilər' } : { to: '/blog', label: t('nav.blog') },
