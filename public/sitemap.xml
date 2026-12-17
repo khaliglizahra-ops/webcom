@@ -64,6 +64,15 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://webcomagency.com/projects</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://webcomagency.com/projects"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webcomagency.com/en/projects"/>
+    <xhtml:link rel="alternate" hreflang="az" href="https://webcomagency.com/az/projects"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://webcomagency.com/projects"/>
+    <lastmod>2026-11-23</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://webcomagency.com/en/work</loc>
     <xhtml:link rel="alternate" hreflang="tr" href="https://webcomagency.com/work"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://webcomagency.com/en/work"/>
